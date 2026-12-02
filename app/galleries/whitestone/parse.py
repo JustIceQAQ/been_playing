@@ -17,18 +17,24 @@ class WhiteStoneParse(ParseInit):
         details = list(p_tag.stripped_strings)
         if len(details) >= 2:
             date_range = details[1]
-            start_date, end_date = date_range.split("-")
+            parts = date_range.split("-", 1)
 
-            start_date = start_date.strip()
-            end_date = end_date.strip()
+            start_date = parts[0].strip()
+            end_date = parts[1].strip() if len(parts) > 1 else ""
 
-            s_y, _, _ = start_date.split(".")
-            if len(end_date.split(".")) != 3:
-                e_m, e_d = end_date.split(".")
+            ok_start_date = start_date.replace(".", "-")
+
+            if not end_date:
+                return f"{ok_start_date} ~"
+
+            end_parts = end_date.split(".")
+            if len(end_parts) == 2:
+                s_y = start_date.split(".")[0]
+                e_m, e_d = end_parts
                 ok_end_date = f"{s_y}-{e_m}-{e_d}"
             else:
                 ok_end_date = end_date.replace(".", "-")
-            ok_start_date = start_date.replace(".", "-")
+
             return f"{ok_start_date} ~ {ok_end_date}"
 
     def get_address(self, *args, **kwargs) -> str | None:
