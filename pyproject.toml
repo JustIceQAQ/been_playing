@@ -42,7 +42,6 @@ dev = [
     "pytest-xdist==3.8.0",
     "faker==40.63.0",
     "click==8.5.1",
-    "pre-commit==4.7.0",
     "cookiecutter>=2.6.0",
     "numpy>=2.5.5",
     "pandas>=3.1.1",
@@ -52,6 +51,7 @@ dev = [
     "branca>=0.8.2",
     "skylos>=5.7.0",
     "pandas-stubs>=3.1.0.261029",
+    "prek>=0.6.0",
 ]
 
 
