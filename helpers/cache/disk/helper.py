@@ -6,7 +6,7 @@ from typing import Any
 from zoneinfo import ZoneInfo
 
 from croniter import croniter
-from diskcache import Cache as package_disk_cache
+from diskcache_community import Cache as package_disk_cache
 
 from helpers.cache.base import CacheBase
 
