@@ -194,7 +194,7 @@ requires-dist = [
     { name = "retry", specifier = "==0.9.2" },
     { name = "rich", specifier = ">=15.0.0" },
     { name = "selectolax", specifier = ">=1.0.2" },
-    { name = "sentry-sdk", specifier = "==2.76.0" },
+    { name = "sentry-sdk", specifier = "==3.0.2" },
     { name = "urllib3", specifier = ">=2.8.0" },
     { name = "wreq", specifier = ">=0.13.0" },
 ]
@@ -215,7 +215,7 @@ dev = [
     { name = "pytest-asyncio", specifier = "==1.5.0" },
     { name = "pytest-xdist", specifier = "==3.8.0" },
     { name = "scikit-learn", specifier = ">=1.9.1" },
-    { name = "skylos", specifier = ">=5.7.0" },
+    { name = "skylos", specifier = ">=5.8.0" },
 ]
 
 [[package]]
@@ -2773,15 +2773,15 @@ wheels = [
 
 [[package]]
 name = "sentry-sdk"
-version = "2.76.0"
+version = "3.0.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "certifi" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/69/f5/0ea84f508b959db1b1349b446034b945ea8c0c7d5b8f463860acbdf77764/sentry_sdk-2.76.0.tar.gz", hash = "sha256:08115d93eab60ab6e49e2b867254aaa0babaca4dfa4d8fcf905c5d980e157041", size = 1092284, upload-time = "2026-11-23T08:47:59.093Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/63/94/c83bcad2118a98b6d4c2dd095323a5cc464f773531bbdc8daf4e8fbb3439/sentry_sdk-3.0.2.tar.gz", hash = "sha256:373f0a15aec8faccfac73bc5e2936224b3ed0802d4316065d418ff3898b9a2da", size = 894198, upload-time = "2026-11-30T08:53:53.106Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e2/7f/ed55e3b972af18226da01dc5d0a11a966cb15d4bc0f5f74ab4e6ba0c105d/sentry_sdk-2.76.0-py3-none-any.whl", hash = "sha256:1cd9a82a1610ce8f472efd3841542e3b957a26d5ffe83ddf48215bfd07c3833f", size = 555933, upload-time = "2026-11-23T08:47:57.442Z" },
+    { url = "https://files.pythonhosted.org/packages/d1/4e/05c3d8e8df0d0b272ad6ee8ce2465ec7f4cae3bc6124151ff5771d353d6f/sentry_sdk-3.0.2-py3-none-any.whl", hash = "sha256:28d9a54cfd3a278618ebb883c1eb93957505f0688d4c15c8ffc9c56ec3bc7c19", size = 477926, upload-time = "2026-11-30T08:53:52.039Z" },
 ]
 
 [[package]]
@@ -2795,7 +2795,7 @@ wheels = [
 
 [[package]]
 name = "skylos"
-version = "5.7.0"
+version = "5.8.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ca9" },
@@ -2822,15 +2822,15 @@ dependencies = [
     { name = "tree-sitter-swift" },
     { name = "tree-sitter-typescript" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/66/fc/1f088140b46a572e18d71e419cd7bdc9aa0c8a2884a5f7260045a7155a4b/skylos-5.7.0.tar.gz", hash = "sha256:ce9fa138bf8cbe41eafb2d96a03e3fc4cc2bfbbc23cd8bd3be8f299bc90c5ea0", size = 7792493, upload-time = "2026-11-19T14:27:57.761Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/5f/af/a471cb64bdaac7bda0499a5ead8d62478f7826ad9a00c96d656905d9ceda/skylos-5.8.0.tar.gz", hash = "sha256:f0bf4733103535d1a69b62e79438784f68d9d796e442b09b9d39f85607763205", size = 8213667, upload-time = "2026-11-23T15:35:50.458Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/bd/9c/5ae0ae445ba4814c039f5fd82c8065f53e4ac5476ddbd3c50210b9e53161/skylos-5.7.0-py3-none-any.whl", hash = "sha256:10870a38f50f849ddcc0ee54fe834c7993f5d33910ac1f7dc53273f9a3f58187", size = 5335802, upload-time = "2026-11-19T14:27:43.898Z" },
-    { url = "https://files.pythonhosted.org/packages/27/bd/66d3ac6851353c388274986336e72cd88c306d7ecc1401d9e06f3fd6b6b5/skylos-5.7.0-py3-none-macosx_10_15_x86_64.whl", hash = "sha256:4cbe2aee297f68b966a658ba9986cef8e62bc486318453705513d777eede491a", size = 7319673, upload-time = "2026-11-19T14:27:46.372Z" },
-    { url = "https://files.pythonhosted.org/packages/5d/8c/67f092d3c98d43e5b973ec1de078b526d3025198b7bfd5b394f9f63ca749/skylos-5.7.0-py3-none-macosx_11_0_arm64.whl", hash = "sha256:9be44d39484a782f2116c7fcfeafa2b4cf62fb1d1e0ece63bf549019e6e38d77", size = 7190604, upload-time = "2026-11-19T14:27:48.24Z" },
-    { url = "https://files.pythonhosted.org/packages/c8/1f/e497b2fa93a34b5eb9729578eb82607440875fef5ab1aa28b36939b31fa1/skylos-5.7.0-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.musllinux_1_1_aarch64.whl", hash = "sha256:47ba6cec00a919917002fd40b5d6b28f90c16fcb7316e7d4a91ba8e90d095170", size = 7138358, upload-time = "2026-11-19T14:27:50.315Z" },
-    { url = "https://files.pythonhosted.org/packages/70/d0/6c62e4905cc6f9432237ca32f3b6ce0397bbbf1f1cab989110b09a639c35/skylos-5.7.0-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.musllinux_1_1_x86_64.whl", hash = "sha256:1fefe2eb3d9ef1af6236ae8f9500e0d1998df3c9cd09da0505a073b771f22533", size = 7305198, upload-time = "2026-11-19T14:27:52.157Z" },
-    { url = "https://files.pythonhosted.org/packages/d3/c1/be9707d5f5c093c8bacbd0ef829c8c273914090ab5e2b3918570b479ef74/skylos-5.7.0-py3-none-win_amd64.whl", hash = "sha256:eca4b7033d85576e66d1c79f8abd1ea7291d38c9dc09a1abba179c4a4e4eff27", size = 7367676, upload-time = "2026-11-19T14:27:53.94Z" },
-    { url = "https://files.pythonhosted.org/packages/f7/40/4dea217b2ded944f750d2a46141e5df7268e74c309795eb9dd5aadf14ea2/skylos-5.7.0-py3-none-win_arm64.whl", hash = "sha256:44a312dea77b7e6dfffca22bcdfc1835465a7b2e3bbfef4d4a2ea176fe807186", size = 7173576, upload-time = "2026-11-19T14:27:55.775Z" },
+    { url = "https://files.pythonhosted.org/packages/83/bd/71520ab06073d5e5060e3b523707553ca7a85e130dbe0bf9e78986f7e9fa/skylos-5.8.0-py3-none-any.whl", hash = "sha256:b81eb4a20442886629079dd4ee87728f814ae7cef3a96eef57d8806107c05151", size = 5670299, upload-time = "2026-11-23T15:35:36.339Z" },
+    { url = "https://files.pythonhosted.org/packages/68/11/20a37362f1293e6ed58a3ba85e12a6c5c1ba748d0e23220fc222686c33d9/skylos-5.8.0-py3-none-macosx_10_15_x86_64.whl", hash = "sha256:6bfd9e612763edece0adc56b404d161624c9ca5a5e8ff5a328f09aa0f5ef920b", size = 7654171, upload-time = "2026-11-23T15:35:38.47Z" },
+    { url = "https://files.pythonhosted.org/packages/26/68/48ae05019193891ee4b7c8320f58fc7aa8244393b5aa23797b17006b3492/skylos-5.8.0-py3-none-macosx_11_0_arm64.whl", hash = "sha256:ce61c85e8f043d3ccde0a5ff7570d8eae40a0f4d5307f1b7ba4467b28621216f", size = 7525103, upload-time = "2026-11-23T15:35:40.248Z" },
+    { url = "https://files.pythonhosted.org/packages/32/75/0879a1861a23c51bc826b6fe6ac9534659acd6f1c8a4051f669b3ad23c4d/skylos-5.8.0-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.musllinux_1_1_aarch64.whl", hash = "sha256:1b4d33ec34c1a4a4d500be5336a841b77a10861aa8bbd891fc5d074945d17df5", size = 7472860, upload-time = "2026-11-23T15:35:42.649Z" },
+    { url = "https://files.pythonhosted.org/packages/a7/1e/b57a210d3517ad770c64b1eb146f115233edfc7a77ff57c125affb2294fb/skylos-5.8.0-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.musllinux_1_1_x86_64.whl", hash = "sha256:a962f85ab1f40bc63ac7777c95a908690b88b2eeb2c2383d7ac1cc8ccd46e677", size = 7639696, upload-time = "2026-11-23T15:35:44.575Z" },
+    { url = "https://files.pythonhosted.org/packages/d2/ce/a2d69265ff088aff9fd37c24c065655c01e2cc0a705b09479d4258ef46f0/skylos-5.8.0-py3-none-win_amd64.whl", hash = "sha256:3480fd042eaa87665433a4aaff05a2895f608f3526682ee4e2ec02194d03dd92", size = 7702175, upload-time = "2026-11-23T15:35:46.288Z" },
+    { url = "https://files.pythonhosted.org/packages/2d/cc/4a463ef5648184fa8229ffcb1a6e920d16d10b523cc3e96f2bc04c1b1015/skylos-5.8.0-py3-none-win_arm64.whl", hash = "sha256:0acbe66f96ec98fe601cc486ac9e87cef275c33308e957a955ff0a8bb4af51d9", size = 7508074, upload-time = "2026-11-23T15:35:48.472Z" },
 ]
 
 [[package]]
@@ -3118,7 +3118,7 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "h11" },
     { name = "jh2" },
-    { name = "qh3", marker = "((platform_machine == 'AMD64' and platform_python_implementation == 'CPython') or (platform_machine == 'ARM64' and platform_python_implementation == 'CPython') or (platform_machine == 'aarch64' and platform_python_implementation == 'CPython') or (platform_machine == 'arm64' and platform_python_implementation == 'CPython') or (platform_machine == 'armv7l' and platform_python_implementation == 'CPython') or (platform_machine == 'i686' and platform_python_implementation == 'CPython') or (platform_machine == 'ppc64' and platform_python_implementation == 'CPython') or (platform_machine == 'ppc64le' and platform_python_implementation == 'CPython') or (platform_machine == 'riscv64' and platform_python_implementation == 'CPython') or (platform_machine == 'riscv64gc' and platform_python_implementation == 'CPython') or (platform_machine == 's390x' and platform_python_implementation == 'CPython') or (platform_machine == 'x86' and platform_python_implementation == 'CPython') or (platform_machine == 'x86_64' and platform_python_implementation == 'CPython')) and (sys_platform == 'darwin' or sys_platform == 'linux' or sys_platform == 'win32')" },
+    { name = "qh3", marker = "(platform_machine == 'AMD64' and platform_python_implementation == 'CPython' and sys_platform == 'darwin') or (platform_machine == 'ARM64' and platform_python_implementation == 'CPython' and sys_platform == 'darwin') or (platform_machine == 'aarch64' and platform_python_implementation == 'CPython' and sys_platform == 'darwin') or (platform_machine == 'arm64' and platform_python_implementation == 'CPython' and sys_platform == 'darwin') or (platform_machine == 'armv7l' and platform_python_implementation == 'CPython' and sys_platform == 'darwin') or (platform_machine == 'i686' and platform_python_implementation == 'CPython' and sys_platform == 'darwin') or (platform_machine == 'ppc64' and platform_python_implementation == 'CPython' and sys_platform == 'darwin') or (platform_machine == 'ppc64le' and platform_python_implementation == 'CPython' and sys_platform == 'darwin') or (platform_machine == 'riscv64' and platform_python_implementation == 'CPython' and sys_platform == 'darwin') or (platform_machine == 'riscv64gc' and platform_python_implementation == 'CPython' and sys_platform == 'darwin') or (platform_machine == 's390x' and platform_python_implementation == 'CPython' and sys_platform == 'darwin') or (platform_machine == 'x86' and platform_python_implementation == 'CPython' and sys_platform == 'darwin') or (platform_machine == 'x86_64' and platform_python_implementation == 'CPython' and sys_platform == 'darwin') or (platform_machine == 'AMD64' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (platform_machine == 'ARM64' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (platform_machine == 'aarch64' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (platform_machine == 'arm64' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (platform_machine == 'armv7l' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (platform_machine == 'i686' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (platform_machine == 'ppc64' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (platform_machine == 'ppc64le' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (platform_machine == 'riscv64' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (platform_machine == 'riscv64gc' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (platform_machine == 's390x' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (platform_machine == 'x86' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (platform_machine == 'x86_64' and platform_python_implementation == 'CPython' and sys_platform == 'linux') or (platform_machine == 'AMD64' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (platform_machine == 'ARM64' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (platform_machine == 'aarch64' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (platform_machine == 'arm64' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (platform_machine == 'armv7l' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (platform_machine == 'i686' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (platform_machine == 'ppc64' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (platform_machine == 'ppc64le' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (platform_machine == 'riscv64' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (platform_machine == 'riscv64gc' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (platform_machine == 's390x' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (platform_machine == 'x86' and platform_python_implementation == 'CPython' and sys_platform == 'win32') or (platform_machine == 'x86_64' and platform_python_implementation == 'CPython' and sys_platform == 'win32')" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/36/28/765b30ba80b434803d287f873453463d9eef9d5cb4e28004196460166976/urllib3_future-2.25.905.tar.gz", hash = "sha256:d5bd25dad01d7358b33f4c7b3f225506231158086ff790028c1de5b38c26e89e", size = 1704064, upload-time = "2026-10-28T13:20:47.275Z" }
 wheels = [
