@@ -9,6 +9,7 @@ from app.museums.npm.parse import (
 )
 from helpers.crawler.headers_helper import generate_headers
 from helpers.crawler.httpx.helper import HttpxAsyncClient
+from helpers.crawler.wreq import WReqAsyncClient
 from helpers.runner.helper import RunnerInit
 from helpers.storage.coordinate import Coordinate, GeoPoint
 from helpers.storage.helper import ExhibitionItem, Information
@@ -58,7 +59,10 @@ class NpmRunner(RunnerInit):
             need_upgrade_insecure_requests=True,
             host="south.npm.gov.tw",
         )
-        async with HttpxAsyncClient(headers=this_header, use_certifi_support=True) as client:
+        async with HttpxAsyncClient(
+            headers=this_header,
+            use_certifi_support=True,
+        ) as client:
             results = await asyncio.gather(
                 *[
                     client.get(
@@ -78,9 +82,11 @@ class NpmRunner(RunnerInit):
         this_header = generate_headers(
             referer="https://www.npm.gov.tw/Exhibition-Current.aspx?sno=03000060&l=1&type=1",
             need_upgrade_insecure_requests=True,
-            host="www.npm.gov.tw",
         )
-        async with HttpxAsyncClient(headers=this_header, use_certifi_support=True) as client:
+
+        async with WReqAsyncClient(
+            headers=this_header,
+        ) as client:
             results = await asyncio.gather(
                 *[
                     client.get(
@@ -91,10 +97,12 @@ class NpmRunner(RunnerInit):
                     ),
                 ]
             )
+        response_html = []
         for response in results:
             response.raise_for_status()
+            response_html.append(await response.text())
 
-        return results
+        return response_html
 
     async def fetch_response(self):
         north_response = await self.fetch_north_response()
@@ -115,7 +123,9 @@ class NpmRunner(RunnerInit):
             north_parsed_dict = {"row": datasets_row, "col": datasets_col}
 
         if north_parsed_dataset_1 is not None:
-            preview_parsed = north_parsed_dataset_1.select(".navtabs-content-static ul.grid > li.mb-8")
+            preview_parsed = north_parsed_dataset_1.select(
+                ".navtabs-content-static ul.grid > li.mb-8",
+            )
             north_parsed_dict["preview"] = preview_parsed
         return north_parsed_dict
 
@@ -130,7 +140,9 @@ class NpmRunner(RunnerInit):
             south_parsed_dataset_1,
         ):
             if parsed_obj is not None:
-                south_parsed_list.extend(parsed_obj.select("div.card_wrap > div.kf_imglist"))
+                south_parsed_list.extend(
+                    parsed_obj.select("div.card_wrap > div.kf_imglist"),
+                )
 
         return south_parsed_list
 
@@ -163,7 +175,7 @@ class NpmRunner(RunnerInit):
                         north_row,
                         NpmRowParse,
                         target_domain="https://www.npm.gov.tw/",
-                    )
+                    ),
                 )
             if (north_col := north.get("col")) is not None:
                 exhibition_items.extend(
@@ -171,7 +183,7 @@ class NpmRunner(RunnerInit):
                         north_col,
                         NpmColParse,
                         target_domain="https://www.npm.gov.tw/",
-                    )
+                    ),
                 )
             if (north_preview := north.get("preview")) is not None:
                 exhibition_items.extend(
@@ -179,20 +191,27 @@ class NpmRunner(RunnerInit):
                         north_preview,
                         NpmPreviewParse,
                         target_domain="https://www.npm.gov.tw/",
-                    )
+                    ),
                 )
 
         if (south := runtime_parsed.get("south")) is not None:
             for item in south:
-                exhibition_items.append(SouthNpmParse(item).parse_to_base_model(ExhibitionItem, *args, **kwargs))
-        return exhibition_items
+                exhibition_items.append(
+                    SouthNpmParse(item).parse_to_base_model(
+                        ExhibitionItem,
+                        *args,
+                        **kwargs,
+                    ),
+                )
+                return exhibition_items
 
 
 async def main():
     from helpers.cache.none.helper import none_cache
     from helpers.image_hosting.none.helper import none_image_hosting
 
-    # from helpers.image_hosting.cloudinary.depends import get_initialized_cloudinary_image_hosting_depends
+    # from helpers.image_hosting.cloudinary.depends import
+    # get_initialized_cloudinary_image_hosting_depends
     await NpmRunner().run(none_cache, none_image_hosting, develop_mode=True)
 
 
