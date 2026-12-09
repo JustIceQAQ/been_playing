@@ -104,7 +104,9 @@ class TaipeiExPoParkRunner(RunnerInit):
         parsed = cast(list[bs4.BeautifulSoup], await super().fetch_parsed())
         p = []
         for row in parsed:
-            p.extend(row.select_one("div.page-block").select("div.event-list"))
+            page_block = row.select_one("div.page-block")
+            if page_block:
+                p.extend(page_block.select("div.event-list"))
         return p
 
 
