@@ -8,7 +8,6 @@ from app.museums.npm.parse import (
     SouthNpmParse,
 )
 from helpers.crawler.headers_helper import generate_headers
-from helpers.crawler.httpx.helper import HttpxAsyncClient
 from helpers.crawler.wreq import WReqAsyncClient
 from helpers.runner.helper import RunnerInit
 from helpers.storage.coordinate import Coordinate, GeoPoint
@@ -59,9 +58,8 @@ class NpmRunner(RunnerInit):
             need_upgrade_insecure_requests=True,
             host="south.npm.gov.tw",
         )
-        async with HttpxAsyncClient(
+        async with WReqAsyncClient(
             headers=this_header,
-            use_certifi_support=True,
         ) as client:
             results = await asyncio.gather(
                 *[
@@ -73,10 +71,12 @@ class NpmRunner(RunnerInit):
                     ),
                 ]
             )
+        response_html = []
         for response in results:
             response.raise_for_status()
+            response_html.append(await response.text())
 
-        return results
+        return response_html
 
     async def fetch_north_response(self):
         this_header = generate_headers(
