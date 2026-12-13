@@ -87,7 +87,10 @@ class RunnerInit(abc.ABC):
 
     async def fetch_items(self, *args, **kwargs):
         exhibition_items = []
-        for item in self.parsed_:
+        items = self.parsed_
+        if items is None:
+            return exhibition_items
+        for item in items:
             data = self.use_parse(item).parse_to_base_model(ExhibitionItem, *args, **kwargs)
             if data.source_url is None:
                 continue
