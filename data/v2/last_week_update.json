@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T13:29:09.930605+08:00",
+  "updated": "2026-12-16T12:04:24.734089+08:00",
   "items": [
     {
       "title": "高雄市立美術館特展《麥可．克雷格-馬丁：日常・解碼》",
@@ -904,6 +904,472 @@
         "展覽類"
       ],
       "UUID": "c29fb59a405c58eaa86a372a723fe4cb"
+    },
+    {
+      "title": "台北國際工具機展",
+      "date": "2027-03-02 ~ 2027-03-06",
+      "date_info": {
+        "start": "2027-03-02",
+        "end": "2027-03-06",
+        "type": 0
+      },
+      "address": "南港展覽館2館南港展覽館1館",
+      "figure": null,
+      "source_url": "http://www.timtos.com.tw",
+      "tags": null,
+      "UUID": "f5762d786c315bd9a198403c599d03a5"
+    },
+    {
+      "title": "《全島火箭人：誰能登月？》沉浸式體驗競賽",
+      "date": "2026-12-16 ~ 2026-12-31",
+      "date_info": {
+        "start": "2026-12-16",
+        "end": "2026-12-31",
+        "type": 0
+      },
+      "address": "嘉義市",
+      "figure": "https://res.klook.com/image/upload/展演頁面活動首圖-326x460_2_p44ezd.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/209810-island-rocketman-the-race-to-the-moon/",
+      "tags": null,
+      "UUID": "585b42ddd9cd5e5492f11fce274ff96b"
+    },
+    {
+      "title": "恐龍大復活關渡探險樂園 關渡碼頭貨櫃市集",
+      "date": "2026-12-16 ~ 2027-02-21",
+      "date_info": {
+        "start": "2026-12-16",
+        "end": "2027-02-21",
+        "type": 0
+      },
+      "address": "台北",
+      "figure": "https://res.klook.com/image/upload/截圖_2026-01-24_12.44.45_mauddh.png",
+      "source_url": "https://www.klook.com/zh-TW/activity/188369-dinosaur-resurrection-guandu-adventure-park/",
+      "tags": null,
+      "UUID": "7ec027448b9c5bc8be5440d481897cbd"
+    },
+    {
+      "title": "學美 CONNECTING",
+      "date": "2026-11-10 ~ 2027-02-14",
+      "date_info": {
+        "start": "2026-11-10",
+        "end": "2027-02-14",
+        "type": 0
+      },
+      "address": "台灣設計館 03 展間",
+      "figure": "https://www.songshanculturalpark.org/gallery/1793241312_a0d2b8265d67fcf24db5.jpg",
+      "source_url": "https://www.songshanculturalpark.org/exhibition/activity/c6a5baf4-98fe-46b0-afac-9b7d9b3474be",
+      "tags": null,
+      "UUID": "7e9413085c825507ac20ff62c9738c33"
+    },
+    {
+      "title": "【樸覺 - 洛貞個展】",
+      "date": "2026-12-19 ~ 2027-01-30",
+      "date_info": {
+        "start": "2026-12-19",
+        "end": "2027-01-30",
+        "type": 0
+      },
+      "address": "阿波羅畫廊",
+      "figure": "https://artemperor.tw/images/no_img/800x420^.jpg?v1",
+      "source_url": "https://artemperor.tw/tidbits/20777",
+      "tags": null,
+      "UUID": "4f5587a6f13852b7a53d0f81a1c30546"
+    },
+    {
+      "title": "現代藝術百年：莫內到馬諦斯－托雷多美術館珍藏展 II",
+      "date": "2026-12-16 ~ 2027-04-13",
+      "date_info": {
+        "start": "2026-12-16",
+        "end": "2027-04-13",
+        "type": 0
+      },
+      "address": "台北",
+      "figure": "https://res.klook.com/image/upload/Klook_展演頁面活動首圖_326x460_2_rypntc.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/242781-monet/",
+      "tags": null,
+      "UUID": "bfdcf8a97a575fb18637d3f1876774d5"
+    },
+    {
+      "title": "《好事成群》大石曉規 2027 新春個展 Little Friends, Big World",
+      "date": "2026-12-29 ~ 2027-02-20",
+      "date_info": {
+        "start": "2026-12-29",
+        "end": "2027-02-20",
+        "type": 0
+      },
+      "address": "西7-2館",
+      "figure": "https://files.huashan1914.com/thumbnails/好事成群__華山官網活動_1920x1080.jpg",
+      "source_url": "https://www.huashan1914.com/exhibition/多納-《好事成群》",
+      "tags": [
+        "展覽"
+      ],
+      "UUID": "6f1701018ae155ca818b944b7e935b15"
+    },
+    {
+      "title": "臺中市立美術館 蠍子與青蛙：國巨基金會典藏展",
+      "date": "2026-12-16 ~ 2027-04-04",
+      "date_info": {
+        "start": "2026-12-16",
+        "end": "2027-04-04",
+        "type": 0
+      },
+      "address": "台中",
+      "figure": "https://res.klook.com/image/upload/line_oa_chat_261016_135508_vt5nz3.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/241499-taichung-museum-of-fine-arts-scorpion-and-frog-yageo-foundation-collection-exhibition/",
+      "tags": null,
+      "UUID": "14ffa723b5495e198d3769701b03d0d4"
+    },
+    {
+      "title": "•₊＊ 2026 北流耶誕小鎮－耶誕老公公不在家 2 ＊₊•",
+      "date": "2026-12-19 ~ 2026-12-20",
+      "date_info": {
+        "start": "2026-12-19",
+        "end": "2026-12-20",
+        "type": 0
+      },
+      "address": "戶外表演空間",
+      "figure": "https://www.tmc.taipei/files/1796120878mGTV2MlruW.jpg",
+      "source_url": "https://www.tmc.taipei/tw/blog/show/2026TMCXMASMUSICLAND",
+      "tags": [
+        "活動及講座"
+      ],
+      "UUID": "08ec0b0044f052729b494b77066ae34e"
+    },
+    {
+      "title": "忠泰美術館當期展覽《藤本壯介建築展：原初．未來．森》",
+      "date": "2026-12-16 ~ 2027-01-03",
+      "date_info": {
+        "start": "2026-12-16",
+        "end": "2027-01-03",
+        "type": 0
+      },
+      "address": "台北",
+      "figure": "https://res.klook.com/image/upload/藤本展Klook_BN_0801_活動首圖_直式_展期款_exqqmd.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/223624-jut-art-museum-current-exhibition-the-architecture-of-sou-fujimoto-primordial-future-forest/",
+      "tags": null,
+      "UUID": "faa4a6221ecb5437b0e740ab4f9cc027"
+    },
+    {
+      "title": "奇美博物館．大英博物館《埃及之王：法老》特展．優惠票",
+      "date": "2026-01-29 ~ 2027-03-01",
+      "date_info": {
+        "start": "2026-01-29",
+        "end": "2027-03-01",
+        "type": 0
+      },
+      "address": "奇美博物館1樓特展廳",
+      "figure": "https://tour.ibon.com.tw/allticket-prod/media/84ce188d-0de0-4257-be4a-5aa4273a660f.jpg",
+      "source_url": "https://tour.ibon.com.tw/event/68fddbb689089b5cec568854",
+      "tags": null,
+      "UUID": "e696263510775311ac17277cc8ce1e65"
+    },
+    {
+      "title": "POP! POP! POP! 流行音樂互動展 - 高雄流行音樂中心",
+      "date": "2026-12-16 ~ 2027-06-13",
+      "date_info": {
+        "start": "2026-12-16",
+        "end": "2027-06-13",
+        "type": 0
+      },
+      "address": "高雄",
+      "figure": "https://res.klook.com/image/upload/常設展klook_326x460_frshdr.png",
+      "source_url": "https://www.klook.com/zh-TW/activity/87496-pop-pop-pop-an-interactive-journey/",
+      "tags": null,
+      "UUID": "dcfe5b9b69a35524b492e090c7b08d96"
+    },
+    {
+      "title": "台北XR沉浸玩家｜《生命的紀元》、《1874那一夜：印象派在巴黎》、《消失的法老》｜松山文創園區",
+      "date": "2026-12-16 ~ 2027-06-30",
+      "date_info": {
+        "start": "2026-12-16",
+        "end": "2027-06-30",
+        "type": 0
+      },
+      "address": "台北",
+      "figure": "https://res.klook.com/image/upload/KLOOK-三合一_展演頁面活動首圖_326x460_3_vgorcy.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/205368-immersive-journey-in-ancient-egypt/",
+      "tags": null,
+      "UUID": "f597f7b9dbb357cf83d5d36e4d533b50"
+    },
+    {
+      "title": "藍寶石大歌廳《秀場傳奇》故事展 - 高雄流行音樂中心",
+      "date": "2026-12-17 ~ 2026-12-31",
+      "date_info": {
+        "start": "2026-12-17",
+        "end": "2026-12-31",
+        "type": 0
+      },
+      "address": "高雄",
+      "figure": "https://res.klook.com/image/upload/0806_藍寶石故事展_326x460_dk8n5p.png",
+      "source_url": "https://www.klook.com/zh-TW/activity/121910-sapphire-hall-legendary-show-story-exhibition/",
+      "tags": null,
+      "UUID": "370708c677c5587abdb11080e194dc4d"
+    },
+    {
+      "title": "【《聖代之間》Somewhere Between Sundae】",
+      "date": "2026-12-15 ~ 2026-12-20",
+      "date_info": {
+        "start": "2026-12-15",
+        "end": "2026-12-20",
+        "type": 0
+      },
+      "address": "Both Gallery",
+      "figure": "https://d2onjhd726mt7c.cloudfront.net/images/datas/000/130/301/782q5qjhqlhxa848xc1r3s13ckydsv15_800x420^.jpg",
+      "source_url": "https://artemperor.tw/tidbits/20776",
+      "tags": null,
+      "UUID": "37273943692250119b3856b76d308513"
+    },
+    {
+      "title": "威剛黑膠音樂博物館典藏展-重返類比",
+      "date": "2026-09-01 ~ 2027-06-30",
+      "date_info": {
+        "start": "2026-09-01",
+        "end": "2027-06-30",
+        "type": 0
+      },
+      "address": "威剛科技總部大樓３樓",
+      "figure": "https://tour.ibon.com.tw/allticket-prod/media/1902e7b0-b5c6-4913-a28d-e2e26f1ce9f2.jpg",
+      "source_url": "https://tour.ibon.com.tw/event/6a743d6265320e5cc9a1619c",
+      "tags": null,
+      "UUID": "59e1292e557d5659bdcbbb2d4225b110"
+    },
+    {
+      "title": "昨日未竟，明日將來，而我們必然相遇",
+      "date": "2026-12-16 ~ 2027-01-31",
+      "date_info": {
+        "start": "2026-12-16",
+        "end": "2027-01-31",
+        "type": 0
+      },
+      "address": null,
+      "figure": "https://hong-gah.org.tw/wp-content/uploads/2026/11/We-Are-Bound-to-Meet.jpg",
+      "source_url": "https://hong-gah.org.tw/hong-gah/https-hong-gah-org-tw-en-hong-gah-where-yesterdays-linger-where-tomorrows-beckon-we-are-bound-to-meet_ch",
+      "tags": null,
+      "UUID": "fcd31fd8fc5953ecb9e1e8545249d4a5"
+    },
+    {
+      "title": "高雄駁二｜還是先躺一下再說？Lay Down【門票】",
+      "date": "2026-12-16 ~ 2027-06-13",
+      "date_info": {
+        "start": "2026-12-16",
+        "end": "2027-06-13",
+        "type": 0
+      },
+      "address": "高雄",
+      "figure": "https://res.klook.com/image/upload/klook_展演頁面活動首圖_1_vnhny0.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/217835-kaohsiung-pier-2-lay-down-ticket/",
+      "tags": null,
+      "UUID": "831c22b6df4f5627826c70cb346e9dbc"
+    },
+    {
+      "title": "【時代的訊號：傳播技術與民主的擾動】系列活動－穿越時光的說書人：一起用紙芝居來說故事！",
+      "date": null,
+      "date_info": {
+        "start": null,
+        "end": null,
+        "type": 2
+      },
+      "address": "鐵道部廳舍1F中央樓梯",
+      "figure": "https://event.culture.tw/mocweb/reg/userFiles/NTM/JpgFile/01/60176/AD/60176_0_0_450596.jpg",
+      "source_url": "https://event.culture.tw/mocweb/reg/NTM/Detail.init.ctr?actId=60176",
+      "tags": null,
+      "UUID": "94704b3fb5c45b82bcd89f94d49d51be"
+    },
+    {
+      "title": "照見・萬象心生—鄒佳哲創作個展",
+      "date": "2026-11-28 ~ 2027-01-17",
+      "date_info": {
+        "start": "2026-11-28",
+        "end": "2027-01-17",
+        "type": 0
+      },
+      "address": "佛光緣美術館台北館",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB01yYZFCZGDv6dg5OSbhl1%2FRfETOy5xybEq5dMfDW7GsH9gpR45A2ChSTNghnjzgGeNdAMQqXZKjsKBzYen1%2FkG3U%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=7634093f-3bdf-43ce-8dcb-b7bb3a86d1ec&PageIndex=3&PageType=1",
+      "tags": null,
+      "UUID": "1440b82b3be65c3aac87305a2a5a9827"
+    },
+    {
+      "title": "排球少年!!動畫 10 週年紀念展 IMMERSIVE EXHIBITION",
+      "date": "2026-12-25 ~ 2027-03-28",
+      "date_info": {
+        "start": "2026-12-25",
+        "end": "2027-03-28",
+        "type": 0
+      },
+      "address": "松山文創園區 多功能展演廳",
+      "figure": "https://www.songshanculturalpark.org/gallery/1795509354_20474918b59ad1b345df.jpg",
+      "source_url": "https://www.songshanculturalpark.org/exhibition/activity/643e7202-39bd-4162-b058-4154bf9aeebc",
+      "tags": null,
+      "UUID": "2b5a93fb9d55500f83673bca31802616"
+    },
+    {
+      "title": "台北國際自行車展覽會",
+      "date": "2027-03-24 ~ 2027-03-27",
+      "date_info": {
+        "start": "2027-03-24",
+        "end": "2027-03-27",
+        "type": 0
+      },
+      "address": "南港展覽館1館南港展覽館2館",
+      "figure": null,
+      "source_url": "http://www.taipeicycle.com.tw",
+      "tags": null,
+      "UUID": "8a37a0c65eba5401833f8d5c35fb9b32"
+    },
+    {
+      "title": "奇美博物館．大英博物館《埃及之王：法老》特展．展期全票",
+      "date": "2026-01-29 ~ 2027-03-01",
+      "date_info": {
+        "start": "2026-01-29",
+        "end": "2027-03-01",
+        "type": 0
+      },
+      "address": "奇美博物館1樓特展廳",
+      "figure": "https://tour.ibon.com.tw/allticket-prod/media/e5da2e95-9937-45da-bf8d-ed042ed11e86.jpg",
+      "source_url": "https://tour.ibon.com.tw/event/68f995b8efc3d065936abb82",
+      "tags": null,
+      "UUID": "30d82384fbf259f68d6b67eec6e76687"
+    },
+    {
+      "title": "傳奇葉王200紀念展-國寶交趾陶大師",
+      "date": "2026-10-24 ~ 2027-04-25",
+      "date_info": {
+        "start": "2026-10-24",
+        "end": "2027-04-25",
+        "type": 0
+      },
+      "address": "嘉義市立博物館1樓特展廳",
+      "figure": "https://museum.chiayi.gov.tw/FileDownload/Exhibitions/20261016100520240309.jpg",
+      "source_url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f16&EndDate=2026%2f12%2f16&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
+      "tags": null,
+      "UUID": "4f9cf5a7cf9256d595533f7f1dcc235f"
+    },
+    {
+      "title": "虎姑婆和他的朋友 勇氣島大冒險",
+      "date": "2026-12-16 ~ 2026-12-20",
+      "date_info": {
+        "start": "2026-12-16",
+        "end": "2026-12-20",
+        "type": 0
+      },
+      "address": "高雄",
+      "figure": "https://res.klook.com/image/upload/326x460_7_sspxeg.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/158367-whoogupo/",
+      "tags": null,
+      "UUID": "ee337e4b1acb50848068ccdd4dc2fe52"
+    },
+    {
+      "title": "高雄市立美術館特展《麥可．克雷格-馬丁：日常・解碼》",
+      "date": "2026-12-16 ~ 2027-03-07",
+      "date_info": {
+        "start": "2026-12-16",
+        "end": "2027-03-07",
+        "type": 0
+      },
+      "address": "高雄",
+      "figure": "https://res.klook.com/image/upload/poster_326x460_cdiseu.png",
+      "source_url": "https://www.klook.com/zh-TW/activity/232542-kaohsiung-museum-of-fine-arts-special-exhibition-michael-craig-martin-decoding-the-everyday/",
+      "tags": null,
+      "UUID": "bbd768741ac956d6b5bd3402c8937512"
+    },
+    {
+      "title": "【一身丘壑—李光裕創作研究展 I】A Landscape Held in the Body: Studies of Lee Kuang-Yu’s Sculptural Practice I",
+      "date": "2026-12-19 ~ 2027-02-14",
+      "date_info": {
+        "start": "2026-12-19",
+        "end": "2027-02-14",
+        "type": 0
+      },
+      "address": "采泥藝術",
+      "figure": "https://d2onjhd726mt7c.cloudfront.net/images/datas/000/130/298/8optiha058s9128nknxz63vsvyurizt9_800x420^.jpg",
+      "source_url": "https://artemperor.tw/tidbits/20737",
+      "tags": null,
+      "UUID": "51dd1ff727c95f9b9b1da6d3f72656df"
+    },
+    {
+      "title": "動物王國大探險展-比薩大學自然史博物館",
+      "date": "2026-12-16 ~ 2027-03-07",
+      "date_info": {
+        "start": "2026-12-16",
+        "end": "2027-03-07",
+        "type": 0
+      },
+      "address": "高雄",
+      "figure": "https://res.klook.com/image/upload/klook_單人預售套票-1_展演頁面活動首圖_326x460_frjonx.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/213304-animal-kingdom-adventure-exhibition-natural-history-museum-of-the-university-of-pisa/",
+      "tags": null,
+      "UUID": "2ceb6a6aae05525f93669d580a2284e6"
+    },
+    {
+      "title": "真鍋大度個展「關係時態」－ 超越模擬的生命形式",
+      "date": "2026-12-16 ~ 2027-01-03",
+      "date_info": {
+        "start": "2026-12-16",
+        "end": "2027-01-03",
+        "type": 0
+      },
+      "address": "台中",
+      "figure": "https://res.klook.com/image/upload/賣票通路m3_FT_外框_Klook-326-460_nifw5k.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/237862-daito-manabe-solo-exhibition-relational-time/",
+      "tags": null,
+      "UUID": "7f7189ff5bec5ac3aad7ba01eb91147a"
+    },
+    {
+      "title": "2026貓貓蟲咖波 咖波小浪漫快閃店 高雄站",
+      "date": "2026-12-25 ~ 2027-02-14",
+      "date_info": {
+        "start": "2026-12-25",
+        "end": "2027-02-14",
+        "type": 0
+      },
+      "address": "P3-1",
+      "figure": "https://pier2.org/upload/event/MIRSFVXA1303986.jpeg",
+      "source_url": "https://pier2.org/exhibition/info/2063/",
+      "tags": null,
+      "UUID": "4b7041b4579b5be28238d7513581ed53"
+    },
+    {
+      "title": "奇美博物館．大英博物館《埃及之王：法老》特展．展期區間票",
+      "date": "2026-01-29 ~ 2027-03-01",
+      "date_info": {
+        "start": "2026-01-29",
+        "end": "2027-03-01",
+        "type": 0
+      },
+      "address": "奇美博物館1樓特展廳",
+      "figure": "https://tour.ibon.com.tw/allticket-prod/media/cbd42de9-7107-4dde-9545-2ba0144bb920.jpg",
+      "source_url": "https://tour.ibon.com.tw/event/69673ef6240de830bb669d22",
+      "tags": null,
+      "UUID": "1ad84b79c472548eace759d933c04a40"
+    },
+    {
+      "title": "「NOVAK – Object, Memory and Space」劉致宏",
+      "date": "2026-11-28 ~ 2027-01-08",
+      "date_info": {
+        "start": "2026-11-28",
+        "end": "2027-01-08",
+        "type": 0
+      },
+      "address": "安卓藝術",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB01wT%2Fs9aIQOPxS2HQu7X4O0eyZEw6NFV9iZYuSTT4HVhJA7AtY382G%2Fi5IDqwJ38cK6mMS4udmlTbyWpvfdyyPvU%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=5e51725b-476c-4b66-8472-edec25c9d27f&PageIndex=2&PageType=1",
+      "tags": null,
+      "UUID": "597897b773d651eb9583543207f5ac4d"
+    },
+    {
+      "title": "唱 我們的歌 流行音樂故事展｜門票｜臺北流行音樂中心",
+      "date": "2026-12-16 ~ 2027-06-13",
+      "date_info": {
+        "start": "2026-12-16",
+        "end": "2027-06-13",
+        "type": 0
+      },
+      "address": "台北",
+      "figure": "https://res.klook.com/image/upload/424_x_592_px_wyc4ya.png",
+      "source_url": "https://www.klook.com/zh-TW/activity/70429-music-island-stories-pop-music-in-taiwan-taipei/",
+      "tags": null,
+      "UUID": "fee0520506055bceb9f084d90060b098"
     }
   ]
 }
