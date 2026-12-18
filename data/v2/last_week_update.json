@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T04:43:07.428345+08:00",
+  "updated": "2026-12-18T13:44:07.585067+08:00",
   "items": [
     {
       "title": "高雄市立美術館特展《麥可．克雷格-馬丁：日常・解碼》",
@@ -3686,6 +3686,426 @@
       "source_url": "https://museum.chiayi.gov.tw/ExhibitionDetailC003310.aspx?Cond=624277e2-8969-4b46-985d-f49b43dbee0b&StartDate=2026%2f12%2f18&EndDate=2026%2f12%2f18&Page=1&appname=ExhibitionListC003310&SearchAdvanced=True",
       "tags": null,
       "UUID": "071a3edf62da5067a1c558f1b61d9b4a"
+    },
+    {
+      "title": "關鍵字：圖像、記憶、碎片",
+      "date": "2027.1.5 ~ 2027.12.26",
+      "date_info": {
+        "start": null,
+        "end": null,
+        "type": 2
+      },
+      "address": "本館",
+      "figure": "https://comet.noonspace.com/w62/ec/MsgInfo/關鍵字_banner_官網首頁手機版.jpg",
+      "source_url": "https://www.juming.org.tw/mainssl/modules/MySpace/BlogInfo.php?xmlid=412474&urlxmlid",
+      "tags": null,
+      "UUID": "b2c3811da9845ab2bb84760960e143f0"
+    },
+    {
+      "title": "流光藝境",
+      "date": "2027-01-30 ~ 2027-04-18",
+      "date_info": {
+        "start": "2027-01-30",
+        "end": "2027-04-18",
+        "type": 0
+      },
+      "address": "松山文創園區 1號倉庫",
+      "figure": null,
+      "source_url": "https://www.opentix.life/program/2112542232877936641",
+      "tags": null,
+      "UUID": "2194b64668035cf7b34c100635672d6f"
+    },
+    {
+      "title": "膽大黨 Animation Works展",
+      "date": "2026-12-25 ~ 2027-04-06",
+      "date_info": {
+        "start": "2026-12-25",
+        "end": "2027-04-06",
+        "type": 0
+      },
+      "address": "華山1914文創園區 東2A、東2B館",
+      "figure": null,
+      "source_url": "https://www.opentix.life/program/2117081547899428865",
+      "tags": null,
+      "UUID": "b751b633c1cb5d13aa5025b22a79066d"
+    },
+    {
+      "title": "無界繁生 王婕林＆賴冠仲聯展",
+      "date": "2027-01-09 ~ 2027-02-20",
+      "date_info": {
+        "start": "2027-01-09",
+        "end": "2027-02-20",
+        "type": 0
+      },
+      "address": "青雲畫廊Cloud Gallery",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB014kHPspgbwmp7dTZJ%2BfuPGFvxKj7wIh%2BhSHZh5CCKZeAALVXyzFbhqNFDWl40JxwzmXTDVACQLKuf6Hgyt7B%2FSE%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=c38e81e9-754b-47bf-a99f-58dc097daa11&PageIndex=3&PageType=1",
+      "tags": null,
+      "UUID": "3c3dc4daeedb5d9d8605b6ec943ee536"
+    },
+    {
+      "title": "她的足跡—大稻埕女性的自主之路",
+      "date": "2026-09-02 ~ 2026-12-31",
+      "date_info": {
+        "start": "2026-09-02",
+        "end": "2026-12-31",
+        "type": 0
+      },
+      "address": "新芳春茶行",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB01zuLV2UFnQLopjzx88ilht1d9WRix3WFTQnL9Cv284ztTNpIgeP87anuUxZMhVpUMN1Wplkzd8WMiU6kze8nMR4%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=2c46874d-9f1b-4f04-bf26-dcdbc8866078&PageIndex=6&PageType=1",
+      "tags": null,
+      "UUID": "c51acce84fb656a6b45e5ede2e6637a3"
+    },
+    {
+      "title": "掌中造物－微型雕塑展",
+      "date": "2026.12.26 ~ 2027.5.23",
+      "date_info": {
+        "start": null,
+        "end": null,
+        "type": 2
+      },
+      "address": "第一展覽室",
+      "figure": "https://comet.noonspace.com/w62/ec/MsgInfo/掌中造物_banner_官網首頁手機版.jpg",
+      "source_url": "https://www.juming.org.tw/mainssl/modules/MySpace/BlogInfo.php?xmlid=412640&urlxmlid",
+      "tags": null,
+      "UUID": "83b3f7ea099a512c81f51d5b8ab01db6"
+    },
+    {
+      "title": "散步遊者市集 冬青日隅・聖誕小市",
+      "date": "2026-12-25 ~ 2026-12-27",
+      "date_info": {
+        "start": "2026-12-25",
+        "end": "2026-12-27",
+        "type": 0
+      },
+      "address": "松山文創園區 北向製菸工廠一樓",
+      "figure": "https://www.songshanculturalpark.org/gallery/1797560444_2cf67e2fc50d8d02039a.jpg",
+      "source_url": "https://www.songshanculturalpark.org/exhibition/activity/ae0d9df7-b3b1-42d9-b1b9-ef67dfec5cb5",
+      "tags": null,
+      "UUID": "b13c6fcd5de75779a8e33878ec286d16"
+    },
+    {
+      "title": "現代藝術百年：莫內到馬諦斯-托雷多美術館珍藏展II",
+      "date": "2026-12-12 ~ 2027-04-13",
+      "date_info": {
+        "start": "2026-12-12",
+        "end": "2027-04-13",
+        "type": 0
+      },
+      "address": "富邦美術館1樓",
+      "figure": null,
+      "source_url": "https://www.opentix.life/program/2107772014162726913",
+      "tags": null,
+      "UUID": "9aa8752088775d01aa41dd63f08d04a5"
+    },
+    {
+      "title": "雕像來了！法國凱布朗利博物館珍藏傑作",
+      "date": "2027-01-22 ~ 2027-05-16",
+      "date_info": {
+        "start": "2027-01-22",
+        "end": "2027-05-16",
+        "type": 0
+      },
+      "address": "屏東縣立美術館",
+      "figure": "https://www-ws.pthg.gov.tw/Upload/2015pthg/194/relpic/18455/738277/8a2eeec3-5fd6-4710-adc9-707c1e1d91f8.png",
+      "source_url": "https://www.cultural.pthg.gov.tw/pt1936/News_Content.aspx?n=8E5540CA059309A8&sms=9775CFD2833343CC&s=A049B7B9F81F2045",
+      "tags": null,
+      "UUID": "2e7c5d2c10495161a6a6e67283a5ab86"
+    },
+    {
+      "title": "【邱德政個展 ——《漫射樹叢》】新竹市鐵道藝術村",
+      "date": "2026-12-11 ~ 2026-12-31",
+      "date_info": {
+        "start": "2026-12-11",
+        "end": "2026-12-31",
+        "type": 0
+      },
+      "address": "新竹市美術館",
+      "figure": "https://d2onjhd726mt7c.cloudfront.net/images/datas/000/130/360/9j2f31n8qqktr8gkrnm79jxdsiyrngii_800x420^.jpg",
+      "source_url": "https://artemperor.tw/tidbits/20784",
+      "tags": null,
+      "UUID": "43903d8505fb59d09f7aeaa0f680f68d"
+    },
+    {
+      "title": "【持田美塩個展 —— 《10 000》】日本橫濱黃金町駐村藝術家交流",
+      "date": "2026-12-05 ~ 2026-12-20",
+      "date_info": {
+        "start": "2026-12-05",
+        "end": "2026-12-20",
+        "type": 0
+      },
+      "address": "新竹市美術館",
+      "figure": "https://d2onjhd726mt7c.cloudfront.net/images/datas/000/130/361/on6agnzw9etbe248iyvosajuj94orl2n_800x420^.jpg",
+      "source_url": "https://artemperor.tw/tidbits/20785",
+      "tags": null,
+      "UUID": "ca0d3c29f93753c284240bb97aceadf5"
+    },
+    {
+      "title": "白色恐怖歷史現場：白色恐怖景美紀念園區主題展",
+      "date": "2021-07-27 ~ 2030-12-31",
+      "date_info": {
+        "start": "2021-07-27",
+        "end": "2030-12-31",
+        "type": 0
+      },
+      "address": "國家人權博物館白色恐怖景美紀念園區兵舍1、2、3號",
+      "figure": "https://event.culture.tw/mocweb/reg/userFiles/NHRM/JpgFile/01/10013/AD/10013_0_0_659256.jpg",
+      "source_url": "https://event.culture.tw/mocweb/reg/NHRM/Detail.init.ctr?actId=10013",
+      "tags": null,
+      "UUID": "3ced9b0b511a50dcb22b2eb8a1efc530"
+    },
+    {
+      "title": "《最強台灣媽——媽祖文化展》",
+      "date": "2027-01-01 ~ 2027-04-06",
+      "date_info": {
+        "start": "2027-01-01",
+        "end": "2027-04-06",
+        "type": 0
+      },
+      "address": "臺北花博公園流行館",
+      "figure": null,
+      "source_url": "https://www.opentix.life/program/2115274531652624385",
+      "tags": null,
+      "UUID": "12e2be0e57375015a1a03668bc7c9056"
+    },
+    {
+      "title": "",
+      "date": "2026-12-19 ~ 2027-03-14",
+      "date_info": {
+        "start": "2026-12-19",
+        "end": "2027-03-14",
+        "type": 0
+      },
+      "address": "大溪公會堂",
+      "figure": "https://ws.tycg.gov.tw/001/Upload/86/relpic/13653/2068496/04bbc698-91f7-451b-bba4-e94c0b95250a@710x470.jpg",
+      "source_url": "https://wem.tycg.gov.tw/Photo_News_Content_Museums.aspx?n=9676&s=2068496",
+      "tags": null,
+      "UUID": "d427ef3d56ad545aa566bb3fedcf2ad0"
+    },
+    {
+      "title": "排球少年!!動畫10週年紀念展 IMMERSIVE EXHIBITION",
+      "date": "2026-12-25 ~ 2027-03-28",
+      "date_info": {
+        "start": "2026-12-25",
+        "end": "2027-03-28",
+        "type": 0
+      },
+      "address": "松山文創園區多功能展演廳",
+      "figure": null,
+      "source_url": "https://www.opentix.life/program/2114976362824007681",
+      "tags": null,
+      "UUID": "7418b9c0a0715bf6889b037bdc605a9e"
+    },
+    {
+      "title": "國立中正紀念堂管理處「她的民主路」常設展",
+      "date": "2026-11-05 ~ 2029-10-31",
+      "date_info": {
+        "start": "2026-11-05",
+        "end": "2029-10-31",
+        "type": 0
+      },
+      "address": "國立中正紀念堂 三樓 多媒體人權展區",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB0180%2BpwwRYpd%2BqSOlqR3JIsTbCdZ7oCVT4c5%2FICnvWgs2W%2BXRUEC7RE2aRE2KsCKg8d8Y6%2BR%2FRauGrAsOngwlq20%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=e33183f7-48d7-49e5-aff4-44cb39f2e584&PageIndex=4&PageType=1",
+      "tags": null,
+      "UUID": "61c31710e378531cbf59ec3e3c2ae617"
+    },
+    {
+      "title": "【《我們 台灣》】",
+      "date": "2026-08-15 ~ 2027-02-28",
+      "date_info": {
+        "start": "2026-08-15",
+        "end": "2027-02-28",
+        "type": 0
+      },
+      "address": "台灣好基金會X池上穀倉藝術館",
+      "figure": "https://d2onjhd726mt7c.cloudfront.net/images/datas/000/130/378/g2dc5suxf8l9tly1xei36zx1vjyaoa5c_800x420^.jpg",
+      "source_url": "https://artemperor.tw/tidbits/20307",
+      "tags": null,
+      "UUID": "1ebd4733174155b6a868592b8742d0ef"
+    },
+    {
+      "title": "《髹光．續語》漆藝展",
+      "date": "2026-11-10 ~ 2026-12-27",
+      "date_info": {
+        "start": "2026-11-10",
+        "end": "2026-12-27",
+        "type": 0
+      },
+      "address": "地方工藝館1樓",
+      "figure": "https://tcdbdata.ntcri.gov.tw/upload/act/8b38d0a95cd9770c6b3174ac362601b549ea662f/60379_0_0_222712.png",
+      "source_url": "https://event.culture.tw/mocweb/reg/NTCRI/Detail.init.ctr?actId=60379",
+      "tags": null,
+      "UUID": "fe7a3096046e5050a8d83296297440f8"
+    },
+    {
+      "title": "【Being Here, Still Becoming: The Present and Possibilities of Youth Painting 】此在，某在青年繪畫的當下與可能-師大美術系學生聯展",
+      "date": "2026-12-14 ~ 2027-03-18",
+      "date_info": {
+        "start": "2026-12-14",
+        "end": "2027-03-18",
+        "type": 0
+      },
+      "address": "Mind the G",
+      "figure": "https://d2onjhd726mt7c.cloudfront.net/images/datas/000/130/287/yklc98s1vfana0tbchs6i6jev2oi1wpw_800x420^.jpg",
+      "source_url": "https://artemperor.tw/tidbits/20708",
+      "tags": null,
+      "UUID": "1f343426eb8552d1b24b5afc8dd918c7"
+    },
+    {
+      "title": "寶可夢 × 工藝展：美與匠心的綺趣相遇",
+      "date": "2027-02-08 ~ 2027-05-02",
+      "date_info": {
+        "start": "2027-02-08",
+        "end": "2027-05-02",
+        "type": 0
+      },
+      "address": "松山文創園區 5號倉庫",
+      "figure": null,
+      "source_url": "https://www.opentix.life/program/2105226400121249793",
+      "tags": null,
+      "UUID": "2fcc16f2c7905212955fac6c80bed040"
+    },
+    {
+      "title": "【展開摺疊的時間】劉芸怡個展",
+      "date": "2026-12-19 ~ 2027-01-30",
+      "date_info": {
+        "start": "2026-12-19",
+        "end": "2027-01-30",
+        "type": 0
+      },
+      "address": "科元藝術 Ke Yuan Gallery",
+      "figure": "https://d2onjhd726mt7c.cloudfront.net/images/datas/000/130/365/5n3v0dsa69567idwqo0kjsc6bpfymwbx_800x420^.jpg",
+      "source_url": "https://artemperor.tw/tidbits/20787",
+      "tags": null,
+      "UUID": "1e33d8f7596e5cc9a6cc69152b95a91f"
+    },
+    {
+      "title": "《看見你我他牠它：健康一體的行動密碼》特展",
+      "date": "2026-05-27 ~ 2027-02-28",
+      "date_info": {
+        "start": "2026-05-27",
+        "end": "2027-02-28",
+        "type": 0
+      },
+      "address": "國立自然科學博物館 第一特展室",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB0151GzAsL79wEC2j1%2Bxy04AR29fPkxVtsLBzIT2kvKVufrsut8v0G7R4CCJnGqIo3lDDY%2BstubzK%2Bs%2Ft5x4arZyM%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=42546c1f-63e0-4c3f-8c5d-9d07ae22fc4d&PageIndex=7&PageType=1",
+      "tags": null,
+      "UUID": "7a94cd9ee5975d1186193c7ec393320f"
+    },
+    {
+      "title": "雕像來了！法國凱布朗利博物館珍藏傑作",
+      "date": "2027-01-22 ~ 2027-05-16",
+      "date_info": {
+        "start": "2027-01-22",
+        "end": "2027-05-16",
+        "type": 0
+      },
+      "address": null,
+      "figure": "https://www-ws.pthg.gov.tw/Upload/2015pthg/194/relpic/18455/738277/8a2eeec3-5fd6-4710-adc9-707c1e1d91f8.png",
+      "source_url": "https://www.cultural.pthg.gov.tw/pt1936/News_Content.aspx?n=8E5540CA059309A8&sms=9775CFD2833343CC&s=A049B7B9F81F2045",
+      "tags": null,
+      "UUID": "2e7c5d2c10495161a6a6e67283a5ab86"
+    },
+    {
+      "title": "《安娜史塔希亞 · 薩莫伊洛娃：影像的氣候》（Anastasia Samoylova: The Climate of Images）",
+      "date": "2026-10-16 ~ 2027-01-10",
+      "date_info": {
+        "start": "2026-10-16",
+        "end": "2027-01-10",
+        "type": 0
+      },
+      "address": "《安娜史塔希亞 · 薩莫伊洛娃：影像的氣候》（Anastasia Samoylova: The Climate of Images）",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB013pGQr8jj%2F7v9LgPgPBkEbNMgNm8IlI7BZMj%2BNGPmEFRYWgZ4PP5uGNCtILsfVywa13Xm8cSPv%2FY5BN4rMLBzyM%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=450fa935-4027-44bb-8453-f3d755e93290&PageIndex=5&PageType=1",
+      "tags": null,
+      "UUID": "0dea03a4fb92599d81e47600b08c698e"
+    },
+    {
+      "title": "《創傷的發光體 政治案件中的女性群像特展》",
+      "date": "2026-12-01 ~ 2027-11-07",
+      "date_info": {
+        "start": "2026-12-01",
+        "end": "2027-11-07",
+        "type": 0
+      },
+      "address": null,
+      "figure": "https://event.culture.tw/mocweb/reg/userFiles/NHRM/JpgFile/01/60038/AD/60038_0_0_19074.jpg",
+      "source_url": "https://event.culture.tw/mocweb/reg/NHRM/Detail.init.ctr?actId=60038",
+      "tags": null,
+      "UUID": "49728f7a4db850b8b5aeef135ffc4086"
+    },
+    {
+      "title": "《奇幻自然》常設展區",
+      "date": "2024-01-19 ~ 2053-12-31",
+      "date_info": {
+        "start": "2024-01-19",
+        "end": "2053-12-31",
+        "type": 0
+      },
+      "address": "國立自然科學博物館 生命科學廳地下一樓",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB01zhDXWwU0ub0vgmDzLRaIETadxmHc%2FncnLn1h7TnMPzNF7RXS81xSlFlnxPbIKug2ZK%2FVNSZOXhxwatzQqc9DNg%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=6533dff4-62ce-471f-b0d8-d08c55a64445&PageIndex=8&PageType=1",
+      "tags": null,
+      "UUID": "08debf03b208568e99b401b90a81ef0a"
+    },
+    {
+      "title": "【遠非陳建榮個展】陳建榮個展",
+      "date": "2026-12-19 ~ 2027-01-30",
+      "date_info": {
+        "start": "2026-12-19",
+        "end": "2027-01-30",
+        "type": 0
+      },
+      "address": "科元藝術 Ke Yuan Gallery",
+      "figure": "https://d2onjhd726mt7c.cloudfront.net/images/datas/000/130/362/go3kc2j4g00em1xyn3qyjzwnu751mfrd_800x420^.jpg",
+      "source_url": "https://artemperor.tw/tidbits/20786",
+      "tags": null,
+      "UUID": "8beaf57470685bb9bfa67204e7998ffb"
+    },
+    {
+      "title": "【從一條線開始-素描的觀看與生成】",
+      "date": "2027-01-08 ~ 2027-02-28",
+      "date_info": {
+        "start": "2027-01-08",
+        "end": "2027-02-28",
+        "type": 0
+      },
+      "address": "高雄市現代畫學會",
+      "figure": "https://d2onjhd726mt7c.cloudfront.net/images/datas/000/130/307/w94shu8nntyhmjrafd1gvtzp0cqvcsm3_800x420^.jpg",
+      "source_url": "https://artemperor.tw/tidbits/20778",
+      "tags": null,
+      "UUID": "c55b11da47355599a7b72eba36815931"
+    },
+    {
+      "title": "【歲月計時之窗】時光典藏記憶庫",
+      "date": "2026-12-01 ~ 2029-11-30",
+      "date_info": {
+        "start": "2026-12-01",
+        "end": "2029-11-30",
+        "type": 0
+      },
+      "address": "財團法人沈春池文教基金會",
+      "figure": "https://d2onjhd726mt7c.cloudfront.net/images/datas/000/130/300/c5qd2kvkcou27tcvfpebmeytms385stm_800x420^.jpg",
+      "source_url": "https://artemperor.tw/tidbits/20775",
+      "tags": null,
+      "UUID": "10f61c9b829b509e93348a12234123d4"
+    },
+    {
+      "title": "2026【唱 我們的歌 流行音樂故事展】",
+      "date": "2026-01-01 ~ 2030-12-31",
+      "date_info": {
+        "start": "2026-01-01",
+        "end": "2030-12-31",
+        "type": 0
+      },
+      "address": "臺北流行音樂中心文化館",
+      "figure": null,
+      "source_url": "https://www.opentix.life/program/1997861121855938561",
+      "tags": null,
+      "UUID": "80fe171a95a95369855fb391b73a99c0"
     }
   ]
 }
