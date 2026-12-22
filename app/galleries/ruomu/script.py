@@ -41,7 +41,7 @@ class RuoMuRunner(RunnerInit):
             need_upgrade_insecure_requests=True,
             host="www.ruomugallery.com",
         )
-        async with HttpxAsyncClient(headers=headers) as client:
+        async with HttpxAsyncClient(headers=headers, use_proxy=True) as client:
             response = await client.get("https://www.ruomugallery.com/exhibitions/")
         return response.text
 
@@ -54,7 +54,7 @@ async def main():
     from helpers.cache.none.helper import none_cache
     from helpers.image_hosting.none.helper import none_image_hosting
 
-    await RuoMuRunner().run(none_cache, none_image_hosting)
+    await RuoMuRunner().run(none_cache, none_image_hosting, develop_mode=True)
 
 
 if __name__ == "__main__":

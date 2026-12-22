@@ -32,7 +32,6 @@ class TFAIRunner(RunnerInit):
 
         async with WReqAsyncClient(
             headers=headers,
-            follow_redirects=True,
         ) as client:
             response = await client.get(
                 "https://www.tfai.org.tw/program/searchAjax?date=&type=Exhibition&location=&topic=",
