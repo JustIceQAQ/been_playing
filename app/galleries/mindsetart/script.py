@@ -39,7 +39,7 @@ class MindSetArtRunner(RunnerInit):
     async def fetch_response(self):
         headers = generate_headers(host="www.art-msac.com")
         cookies = generate_cookies(other_cookies={"splash_screen_disabled": "true"})
-        async with HttpxAsyncClient(headers=headers, disable_ipv6=True) as client:
+        async with HttpxAsyncClient(headers=headers, disable_ipv6=True, use_proxy=True) as client:
             response = await client.get("https://www.art-msac.com/exhibitions/", cookies=cookies)
         return response.text
 
