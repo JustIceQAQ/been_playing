@@ -10,7 +10,7 @@ class WReqAsyncClient:
             runtime_kwargs["proxies"] = get_proxy_adapter().to_wreq()
         self.client = wreq.Client(
             *args,
-            emulation=wreq.Emulation(profile=wreq.Profile.Firefox149),
+            emulation=wreq.Emulation(profile=wreq.Profile.Firefox152),
             redirect=wreq.redirect.Policy.limited(10),
             **runtime_kwargs,
             **kwargs,
