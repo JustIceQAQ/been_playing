@@ -58,9 +58,7 @@ class NpmRunner(RunnerInit):
             need_upgrade_insecure_requests=True,
             host="south.npm.gov.tw",
         )
-        async with WReqAsyncClient(
-            headers=this_header,
-        ) as client:
+        async with WReqAsyncClient(headers=this_header, use_proxies=True) as client:
             results = await asyncio.gather(
                 *[
                     client.get(
@@ -86,6 +84,7 @@ class NpmRunner(RunnerInit):
 
         async with WReqAsyncClient(
             headers=this_header,
+            use_proxies=True,
         ) as client:
             results = await asyncio.gather(
                 *[
