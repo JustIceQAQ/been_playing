@@ -30,11 +30,10 @@ class TFAIRunner(RunnerInit):
         )
         cookies = generate_cookies(need_js_ession_id=True)
 
-        async with WReqAsyncClient(
-            headers=headers,
-        ) as client:
+        async with WReqAsyncClient() as client:
             response = await client.get(
                 "https://www.tfai.org.tw/program/searchAjax?date=&type=Exhibition&location=&topic=",
+                headers=headers,
                 cookies=cookies,
             )
             response.raise_for_status()

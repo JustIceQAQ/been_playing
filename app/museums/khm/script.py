@@ -38,20 +38,18 @@ class KhmRunner(RunnerInit):
             venue_type=VenueType.MUSEUM,
         )
 
-    async def sub_get_response(self, client: Client, url: str) -> str:
-        response = await client.get(url)
+    async def sub_get_response(self, client: Client, url: str, *args, **kwargs) -> str:
+        response = await client.get(url, **kwargs)
         return await response.text()
 
     async def fetch_response(self):
         current_exhibitions_url = "https://khm.org.tw/tw/exhibition/currentexhibitions"
         permanent_exhibitions = "https://khm.org.tw/tw/exhibition/permanentexhibitions"
         headers = generate_headers(referer=current_exhibitions_url, not_use_user_agent=True)
-        async with WReqAsyncClient(
-            headers=headers,
-        ) as client:
+        async with WReqAsyncClient() as client:
             responses = await asyncio.gather(
-                self.sub_get_response(client, current_exhibitions_url),
-                self.sub_get_response(client, permanent_exhibitions),
+                self.sub_get_response(client, current_exhibitions_url, headers=headers),
+                self.sub_get_response(client, permanent_exhibitions, headers=headers),
             )
         return responses
 
@@ -68,7 +66,7 @@ async def main():
     from helpers.cache.none.helper import none_cache
     from helpers.image_hosting.none.helper import none_image_hosting
 
-    await KhmRunner().run(none_cache, none_image_hosting)
+    await KhmRunner().run(none_cache, none_image_hosting, develop_mode=True)
 
 
 if __name__ == "__main__":

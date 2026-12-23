@@ -17,7 +17,7 @@ class WReqAsyncClient:
         )
 
     async def __aenter__(self) -> wreq.Client:
-        return self.client
+        return await self.client.__aenter__()
 
     async def __aexit__(self, exc_type, exc_val, exc_tb):
-        pass
+        return await self.client.__aexit__(exc_type, exc_val, exc_tb)

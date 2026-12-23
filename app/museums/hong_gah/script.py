@@ -43,11 +43,11 @@ class HongGahRunner(RunnerInit):
             referer="https://hong-gah.org.tw/exhibitions-zh",
             x_requested_with="XMLHttpRequest",
         )
-        async with WReqAsyncClient(
-            headers=headers,
-            follow_redirects=True,
-        ) as client:
-            response = await client.get("https://hong-gah.org.tw/exhibitions-zh")
+        async with WReqAsyncClient() as client:
+            response = await client.get(
+                "https://hong-gah.org.tw/exhibitions-zh",
+                headers=headers,
+            )
         return await response.text()
 
     async def fetch_parsed(self):
