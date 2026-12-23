@@ -49,8 +49,8 @@ class CLabRunner(RunnerInit):
         headers = generate_headers()
         cookies = generate_cookies(other_cookies={"language": "zh"})
 
-        async with WReqAsyncClient(headers=headers, cookies=cookies) as client:
-            responses = await client.get("https://clab.org.tw/zh/events?__rw=1")
+        async with WReqAsyncClient() as client:
+            responses = await client.get("https://clab.org.tw/zh/events?__rw=1", headers=headers, cookies=cookies)
         return await responses.text()
 
     def extract_json_array(self, text: str, key_name: str) -> list[dict] | None:

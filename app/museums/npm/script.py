@@ -58,14 +58,16 @@ class NpmRunner(RunnerInit):
             need_upgrade_insecure_requests=True,
             host="south.npm.gov.tw",
         )
-        async with WReqAsyncClient(headers=this_header, use_proxies=True) as client:
+        async with WReqAsyncClient(use_proxies=True) as client:
             results = await asyncio.gather(
                 *[
                     client.get(
                         "https://south.npm.gov.tw/ExhibitionsListC003110.aspx?appname=Exhibition3112",
+                        headers=this_header,
                     ),
                     client.get(
                         "https://south.npm.gov.tw/ExhibitionsListC003110.aspx?appname=Exhibition3111",
+                        headers=this_header,
                     ),
                 ]
             )
@@ -83,16 +85,17 @@ class NpmRunner(RunnerInit):
         )
 
         async with WReqAsyncClient(
-            headers=this_header,
             use_proxies=True,
         ) as client:
             results = await asyncio.gather(
                 *[
                     client.get(
                         "https://www.npm.gov.tw/Exhibition-Current.aspx?sno=03000060&l=1&type=1",
+                        headers=this_header,
                     ),
                     client.get(
                         "https://www.npm.gov.tw/Exhibition-Preview.aspx?sno=03000061&l=1",
+                        headers=this_header,
                     ),
                 ]
             )

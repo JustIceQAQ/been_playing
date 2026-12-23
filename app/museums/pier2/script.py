@@ -46,8 +46,10 @@ class Pier2Runner(RunnerInit):
             "type": "exhibition",
             "date": f"{datetime.date.today():%Y-%m-%d}",
         }
-        async with WReqAsyncClient(headers=headers, use_proxies=True) as client:
-            response = await client.post("https://pier2.org/api/eventList.php", query=params, cookies=cookies)
+        async with WReqAsyncClient(use_proxies=True) as client:
+            response = await client.post(
+                "https://pier2.org/api/eventList.php", query=params, headers=headers, cookies=cookies
+            )
         return await safe_json(response, "Pier2")
 
     async def fetch_parsed(self):
