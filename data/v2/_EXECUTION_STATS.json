@@ -1,694 +1,694 @@
 {
-  "generated_at": "2026-12-26T05:28:19.308651+08:00",
+  "generated_at": "2026-12-26T14:24:40.162044+08:00",
   "runners": [
     {
       "code_name": "FuZhong15",
       "fullname": "府中15",
-      "execution_time": 78.31,
-      "last_update": "2026-12-25T21:27:16Z"
-    },
-    {
-      "code_name": "KKDay",
-      "fullname": "KKDay",
-      "execution_time": 66.3935,
-      "last_update": "2026-12-25T21:25:21Z"
+      "execution_time": 73.4681,
+      "last_update": "2026-12-26T06:24:18Z"
     },
     {
       "code_name": "Jam",
       "fullname": "忠泰美術館",
-      "execution_time": 65.433,
-      "last_update": "2026-12-25T21:25:51Z"
+      "execution_time": 67.9872,
+      "last_update": "2026-12-26T06:23:31Z"
+    },
+    {
+      "code_name": "KKDay",
+      "fullname": "KKDay",
+      "execution_time": 65.7872,
+      "last_update": "2026-12-26T06:22:16Z"
     },
     {
       "code_name": "KingCarArt",
       "fullname": "金車文藝中心",
-      "execution_time": 64.4649,
-      "last_update": "2026-12-25T21:26:22Z"
+      "execution_time": 64.0337,
+      "last_update": "2026-12-26T06:23:29Z"
     },
     {
       "code_name": "CapitalArt",
       "fullname": "首都藝術中心",
-      "execution_time": 63.1668,
-      "last_update": "2026-12-25T21:28:19Z"
-    },
-    {
-      "code_name": "WhiteStone",
-      "fullname": "白石畫廊",
-      "execution_time": 60.6716,
-      "last_update": "2026-12-25T21:28:05Z"
+      "execution_time": 61.9927,
+      "last_update": "2026-12-26T06:24:40Z"
     },
     {
       "code_name": "BooksTickets",
       "fullname": "博客來售票網",
-      "execution_time": 60.4425,
-      "last_update": "2026-12-25T21:25:15Z"
+      "execution_time": 60.5862,
+      "last_update": "2026-12-26T06:22:11Z"
     },
     {
       "code_name": "AS241",
       "fullname": "新竹241藝術空間",
-      "execution_time": 60.3899,
-      "last_update": "2026-12-25T21:26:49Z"
+      "execution_time": 60.2403,
+      "last_update": "2026-12-26T06:23:44Z"
     },
     {
       "code_name": "KKTix",
       "fullname": "KKTix",
-      "execution_time": 60.1362,
-      "last_update": "2026-12-25T21:25:22Z"
-    },
-    {
-      "code_name": "CultureExpress",
-      "fullname": "文化快遞",
-      "execution_time": 13.3328,
-      "last_update": "2026-12-25T21:24:28Z"
+      "execution_time": 60.2021,
+      "last_update": "2026-12-26T06:22:18Z"
     },
     {
       "code_name": "PT1936",
       "fullname": "屏菸1936文化基地",
-      "execution_time": 12.6245,
-      "last_update": "2026-12-25T21:26:06Z"
+      "execution_time": 13.08,
+      "last_update": "2026-12-26T06:23:03Z"
+    },
+    {
+      "code_name": "CultureExpress",
+      "fullname": "文化快遞",
+      "execution_time": 10.739,
+      "last_update": "2026-12-26T06:21:21Z"
     },
     {
       "code_name": "CG1839",
       "fullname": "1839 當代藝廊",
-      "execution_time": 9.1962,
-      "last_update": "2026-12-25T21:27:16Z"
+      "execution_time": 7.8672,
+      "last_update": "2026-12-26T06:23:41Z"
     },
     {
       "code_name": "PTCAM",
       "fullname": "屏東縣立美術館",
-      "execution_time": 9.1277,
-      "last_update": "2026-12-25T21:25:37Z"
+      "execution_time": 7.8119,
+      "last_update": "2026-12-26T06:22:36Z"
     },
     {
       "code_name": "SSHM",
       "fullname": "新北市立十三行博物館",
-      "execution_time": 7.6753,
-      "last_update": "2026-12-25T21:27:01Z"
-    },
-    {
-      "code_name": "CCAM",
-      "fullname": "彰化縣立美術館",
-      "execution_time": 5.7776,
-      "last_update": "2026-12-25T21:26:31Z"
-    },
-    {
-      "code_name": "HuaLien1913",
-      "fullname": "花蓮文化創意產業園區",
-      "execution_time": 5.7516,
-      "last_update": "2026-12-25T21:26:56Z"
-    },
-    {
-      "code_name": "NTPC",
-      "fullname": "新北市立鶯歌陶瓷博物館",
-      "execution_time": 5.3701,
-      "last_update": "2026-12-25T21:25:33Z"
-    },
-    {
-      "code_name": "TaipeiExPoPark",
-      "fullname": "花博公園",
-      "execution_time": 5.3604,
-      "last_update": "2026-12-25T21:26:42Z"
-    },
-    {
-      "code_name": "Ntm",
-      "fullname": "國立臺灣博物館",
-      "execution_time": 5.3533,
-      "last_update": "2026-12-25T21:26:51Z"
-    },
-    {
-      "code_name": "ELandAM",
-      "fullname": "宜蘭美術館",
-      "execution_time": 5.2434,
-      "last_update": "2026-12-25T21:26:25Z"
-    },
-    {
-      "code_name": "TnamMuseum",
-      "fullname": "臺南市美術館",
-      "execution_time": 4.9425,
-      "last_update": "2026-12-25T21:26:54Z"
-    },
-    {
-      "code_name": "XZCAC",
-      "fullname": "新莊文化藝術中心",
-      "execution_time": 4.9098,
-      "last_update": "2026-12-25T21:25:52Z"
-    },
-    {
-      "code_name": "HuaShan1914",
-      "fullname": "華山1914文化創意產業園區",
-      "execution_time": 4.8153,
-      "last_update": "2026-12-25T21:26:58Z"
+      "execution_time": 4.8206,
+      "last_update": "2026-12-26T06:22:18Z"
     },
     {
       "code_name": "ArtEmperor",
       "fullname": "非池中藝術網",
-      "execution_time": 4.6588,
-      "last_update": "2026-12-25T21:24:21Z"
+      "execution_time": 4.4696,
+      "last_update": "2026-12-26T06:21:17Z"
     },
     {
-      "code_name": "Npm",
-      "fullname": "國立故宮博物院",
-      "execution_time": 4.649,
-      "last_update": "2026-12-25T21:25:42Z"
+      "code_name": "TaipeiExPoPark",
+      "fullname": "花博公園",
+      "execution_time": 4.3871,
+      "last_update": "2026-12-26T06:21:53Z"
+    },
+    {
+      "code_name": "HuaLien1913",
+      "fullname": "花蓮文化創意產業園區",
+      "execution_time": 4.0224,
+      "last_update": "2026-12-26T06:22:14Z"
+    },
+    {
+      "code_name": "NTPC",
+      "fullname": "新北市立鶯歌陶瓷博物館",
+      "execution_time": 3.9678,
+      "last_update": "2026-12-26T06:22:32Z"
+    },
+    {
+      "code_name": "Ntm",
+      "fullname": "國立臺灣博物館",
+      "execution_time": 3.954,
+      "last_update": "2026-12-26T06:22:04Z"
     },
     {
       "code_name": "NtSec",
       "fullname": "國立臺灣科學教育館",
-      "execution_time": 4.6057,
-      "last_update": "2026-12-25T21:25:38Z"
+      "execution_time": 3.7446,
+      "last_update": "2026-12-26T06:22:36Z"
     },
     {
-      "code_name": "kmoa",
-      "fullname": "基隆美術館",
-      "execution_time": 4.5154,
-      "last_update": "2026-12-25T21:24:33Z"
-    },
-    {
-      "code_name": "TAM",
-      "fullname": "臺東美術館",
-      "execution_time": 4.4398,
-      "last_update": "2026-12-25T21:26:53Z"
+      "code_name": "ELandAM",
+      "fullname": "宜蘭美術館",
+      "execution_time": 3.6961,
+      "last_update": "2026-12-26T06:21:30Z"
     },
     {
       "code_name": "NHRM",
       "fullname": "國家人權博物館",
-      "execution_time": 4.3711,
-      "last_update": "2026-12-25T21:26:36Z"
+      "execution_time": 3.6728,
+      "last_update": "2026-12-26T06:21:47Z"
     },
     {
-      "code_name": "BoPiLiao",
-      "fullname": "剝皮寮歷史街區",
-      "execution_time": 4.0148,
-      "last_update": "2026-12-25T21:26:38Z"
+      "code_name": "HuaShan1914",
+      "fullname": "華山1914文化創意產業園區",
+      "execution_time": 3.3746,
+      "last_update": "2026-12-26T06:22:14Z"
     },
     {
-      "code_name": "KdMoFa",
-      "fullname": "關渡美術館",
-      "execution_time": 3.5185,
-      "last_update": "2026-12-25T21:26:45Z"
+      "code_name": "XZCAC",
+      "fullname": "新莊文化藝術中心",
+      "execution_time": 3.0896,
+      "last_update": "2026-12-26T06:22:46Z"
     },
     {
-      "code_name": "NTNUArtMuseum",
-      "fullname": "師大美術館",
-      "execution_time": 3.4676,
-      "last_update": "2026-12-25T21:25:26Z"
-    },
-    {
-      "code_name": "Culture435",
-      "fullname": "板橋435藝文特區",
-      "execution_time": 3.2886,
-      "last_update": "2026-12-25T21:26:20Z"
+      "code_name": "CCAM",
+      "fullname": "彰化縣立美術館",
+      "execution_time": 3.0258,
+      "last_update": "2026-12-26T06:21:37Z"
     },
     {
       "code_name": "TyCg",
       "fullname": "桃園市立大溪木藝生態博物館",
-      "execution_time": 3.2354,
-      "last_update": "2026-12-25T21:24:44Z"
+      "execution_time": 2.9197,
+      "last_update": "2026-12-26T06:22:25Z"
     },
     {
-      "code_name": "MindSetArt",
-      "fullname": "安卓藝術",
-      "execution_time": 3.1688,
-      "last_update": "2026-12-25T21:27:16Z"
+      "code_name": "kmoa",
+      "fullname": "基隆美術館",
+      "execution_time": 2.8285,
+      "last_update": "2026-12-26T06:22:23Z"
     },
     {
-      "code_name": "IOESinica",
-      "fullname": "中央研究院-民族學研究所博物館",
-      "execution_time": 2.9556,
-      "last_update": "2026-12-25T21:25:56Z"
-    },
-    {
-      "code_name": "TwTc",
-      "fullname": "台北世貿中心",
-      "execution_time": 2.8078,
-      "last_update": "2026-12-25T21:26:26Z"
-    },
-    {
-      "code_name": "RuoMu",
-      "fullname": "若木藝廊",
-      "execution_time": 2.7454,
-      "last_update": "2026-12-25T21:27:13Z"
-    },
-    {
-      "code_name": "ttcsec",
-      "fullname": "國立臺東生活美學館",
-      "execution_time": 2.743,
-      "last_update": "2026-12-25T21:26:10Z"
-    },
-    {
-      "code_name": "SoKaArt",
-      "fullname": "索卡藝術中心",
-      "execution_time": 2.7148,
-      "last_update": "2026-12-25T21:27:09Z"
+      "code_name": "Npm",
+      "fullname": "國立故宮博物院",
+      "execution_time": 2.5099,
+      "last_update": "2026-12-26T06:22:39Z"
     },
     {
       "code_name": "iCulture",
       "fullname": "iCulture 藝文資源資訊平台",
-      "execution_time": 2.618,
-      "last_update": "2026-12-25T21:24:16Z"
-    },
-    {
-      "code_name": "Nrm",
-      "fullname": "國家鐵道博物館",
-      "execution_time": 2.5607,
-      "last_update": "2026-12-25T21:26:16Z"
-    },
-    {
-      "code_name": "khm",
-      "fullname": "高雄市立歷史博物館",
-      "execution_time": 2.5406,
-      "last_update": "2026-12-25T21:26:42Z"
-    },
-    {
-      "code_name": "KmFa",
-      "fullname": "高雄市立美術館",
-      "execution_time": 2.528,
-      "last_update": "2026-12-25T21:27:07Z"
-    },
-    {
-      "code_name": "hkm",
-      "fullname": "華岡博物館",
-      "execution_time": 2.441,
-      "last_update": "2026-12-25T21:26:33Z"
-    },
-    {
-      "code_name": "ChiayiAM",
-      "fullname": "嘉義市立美術館",
-      "execution_time": 2.3666,
-      "last_update": "2026-12-25T21:25:26Z"
-    },
-    {
-      "code_name": "JuMing",
-      "fullname": "朱銘美術館",
-      "execution_time": 2.3529,
-      "last_update": "2026-12-25T21:25:41Z"
-    },
-    {
-      "code_name": "CZH",
-      "fullname": "彰化藝術館",
-      "execution_time": 2.2938,
-      "last_update": "2026-12-25T21:27:04Z"
-    },
-    {
-      "code_name": "HcccArt",
-      "fullname": "花蓮美術館",
-      "execution_time": 2.2771,
-      "last_update": "2026-12-25T21:26:31Z"
-    },
-    {
-      "code_name": "ChiayiMM",
-      "fullname": "嘉義市立博物館",
-      "execution_time": 2.273,
-      "last_update": "2026-12-25T21:25:46Z"
-    },
-    {
-      "code_name": "Tcam",
-      "fullname": "臺中市立美術館",
-      "execution_time": 2.1737,
-      "last_update": "2026-12-25T21:25:48Z"
-    },
-    {
-      "code_name": "AAAArchives",
-      "fullname": "國家發展委員會檔案管理局",
-      "execution_time": 1.9096,
-      "last_update": "2026-12-25T21:26:27Z"
-    },
-    {
-      "code_name": "MuseumPost",
-      "fullname": "郵政博物館",
-      "execution_time": 1.899,
-      "last_update": "2026-12-25T21:24:35Z"
-    },
-    {
-      "code_name": "MoMaTainan",
-      "fullname": "臺南國家美術館",
-      "execution_time": 1.8977,
-      "last_update": "2026-12-25T21:25:17Z"
-    },
-    {
-      "code_name": "HongGah",
-      "fullname": "鳳甲美術館",
-      "execution_time": 1.8883,
-      "last_update": "2026-12-25T21:24:41Z"
-    },
-    {
-      "code_name": "PACT",
-      "fullname": "台北偶戲館",
-      "execution_time": 1.8875,
-      "last_update": "2026-12-25T21:27:00Z"
-    },
-    {
-      "code_name": "AfmcHall2",
-      "fullname": "中壢藝術館",
-      "execution_time": 1.8683,
-      "last_update": "2026-12-25T21:26:13Z"
-    },
-    {
-      "code_name": "NTAEC",
-      "fullname": "國立台灣藝術教育館",
-      "execution_time": 1.8562,
-      "last_update": "2026-12-25T21:25:23Z"
-    },
-    {
-      "code_name": "AfmcHall1",
-      "fullname": "桃園展演中心",
-      "execution_time": 1.8321,
-      "last_update": "2026-12-25T21:25:39Z"
-    },
-    {
-      "code_name": "NCPI",
-      "fullname": "國家攝影文化中心",
-      "execution_time": 1.7786,
-      "last_update": "2026-12-25T21:26:39Z"
-    },
-    {
-      "code_name": "TaiwanHistorica",
-      "fullname": "國史館臺灣文獻館",
-      "execution_time": 1.7781,
-      "last_update": "2026-12-25T21:25:44Z"
-    },
-    {
-      "code_name": "Nmh",
-      "fullname": "國立歷史博物館",
-      "execution_time": 1.7687,
-      "last_update": "2026-12-25T21:27:04Z"
-    },
-    {
-      "code_name": "ChiPoLin",
-      "fullname": "齊柏林空間",
-      "execution_time": 1.7534,
-      "last_update": "2026-12-25T21:26:43Z"
-    },
-    {
-      "code_name": "Judicial",
-      "fullname": "司法博物館",
-      "execution_time": 1.7489,
-      "last_update": "2026-12-25T21:24:46Z"
-    },
-    {
-      "code_name": "Yatsen",
-      "fullname": "國立國父紀念館",
-      "execution_time": 1.6788,
-      "last_update": "2026-12-25T21:27:02Z"
-    },
-    {
-      "code_name": "MoCaTaipei",
-      "fullname": "台北當代藝術館",
-      "execution_time": 1.6676,
-      "last_update": "2026-12-25T21:25:28Z"
-    },
-    {
-      "code_name": "NMTL",
-      "fullname": "國立臺灣文學館",
-      "execution_time": 1.6668,
-      "last_update": "2026-12-25T21:24:37Z"
-    },
-    {
-      "code_name": "NMTH",
-      "fullname": "國立臺灣歷史博物館",
-      "execution_time": 1.6259,
-      "last_update": "2026-12-25T21:25:57Z"
-    },
-    {
-      "code_name": "IBon",
-      "fullname": "IBon 售票",
-      "execution_time": 1.5493,
-      "last_update": "2026-12-25T21:24:15Z"
-    },
-    {
-      "code_name": "HistorySinica",
-      "fullname": "中央研究院-歷史文物陳列館",
-      "execution_time": 1.4239,
-      "last_update": "2026-12-25T21:25:53Z"
-    },
-    {
-      "code_name": "XiZhiTang",
-      "fullname": "羲之堂畫廊",
-      "execution_time": 1.4136,
-      "last_update": "2026-12-25T21:27:06Z"
-    },
-    {
-      "code_name": "MoNTUE",
-      "fullname": "北師美術館",
-      "execution_time": 1.3865,
-      "last_update": "2026-12-25T21:26:45Z"
-    },
-    {
-      "code_name": "tncsec",
-      "fullname": "國立臺南生活美學館",
-      "execution_time": 1.3431,
-      "last_update": "2026-12-25T21:25:47Z"
-    },
-    {
-      "code_name": "NtMofa",
-      "fullname": "國立臺灣美術館",
-      "execution_time": 1.3263,
-      "last_update": "2026-12-25T21:27:02Z"
-    },
-    {
-      "code_name": "PTAM",
-      "fullname": "屏東美術館",
-      "execution_time": 1.32,
-      "last_update": "2026-12-25T21:26:59Z"
-    },
-    {
-      "code_name": "KiShuAn",
-      "fullname": "紀州庵文學森林",
-      "execution_time": 1.3031,
-      "last_update": "2026-12-25T21:25:45Z"
-    },
-    {
-      "code_name": "CKSMH",
-      "fullname": "中正紀念堂",
-      "execution_time": 1.2882,
-      "last_update": "2026-12-25T21:25:44Z"
-    },
-    {
-      "code_name": "chcsec",
-      "fullname": "國立彰化生活美學館",
-      "execution_time": 1.2824,
-      "last_update": "2026-12-25T21:27:04Z"
-    },
-    {
-      "code_name": "UdnFunLife",
-      "fullname": "udn售票網",
-      "execution_time": 1.2293,
-      "last_update": "2026-12-25T21:24:14Z"
-    },
-    {
-      "code_name": "Tmc",
-      "fullname": "台北流行音樂中心",
-      "execution_time": 1.2278,
-      "last_update": "2026-12-25T21:26:49Z"
-    },
-    {
-      "code_name": "NWAC",
-      "fullname": "內惟藝術中心",
-      "execution_time": 1.2269,
-      "last_update": "2026-12-25T21:27:10Z"
-    },
-    {
-      "code_name": "Mofia",
-      "fullname": "臺中市纖維工藝博物館",
-      "execution_time": 1.2261,
-      "last_update": "2026-12-25T21:25:54Z"
-    },
-    {
-      "code_name": "SongShanCulturalPark",
-      "fullname": "松山文創園區",
-      "execution_time": 1.2121,
-      "last_update": "2026-12-25T21:25:27Z"
-    },
-    {
-      "code_name": "YoChangArt",
-      "fullname": "有章藝術博物館",
-      "execution_time": 1.2083,
-      "last_update": "2026-12-25T21:27:00Z"
-    },
-    {
-      "code_name": "OCAM",
-      "fullname": "陽明海洋文化藝術館",
-      "execution_time": 1.1976,
-      "last_update": "2026-12-25T21:24:39Z"
-    },
-    {
-      "code_name": "AfmcHall5",
-      "fullname": "A8藝文中心",
-      "execution_time": 1.1833,
-      "last_update": "2026-12-25T21:26:46Z"
-    },
-    {
-      "code_name": "AfmcHall6",
-      "fullname": "桃園陽光劇場",
-      "execution_time": 1.1558,
-      "last_update": "2026-12-25T21:27:03Z"
-    },
-    {
-      "code_name": "CLab",
-      "fullname": "台灣當代文化實驗場 C-Lab",
-      "execution_time": 1.1472,
-      "last_update": "2026-12-25T21:26:11Z"
-    },
-    {
-      "code_name": "Alien",
-      "fullname": "金馬賓館當代美術館",
-      "execution_time": 1.1298,
-      "last_update": "2026-12-25T21:26:23Z"
-    },
-    {
-      "code_name": "nhclac",
-      "fullname": "國立新竹生活美學館",
-      "execution_time": 1.1118,
-      "last_update": "2026-12-25T21:25:42Z"
-    },
-    {
-      "code_name": "AfmcHall3",
-      "fullname": "桃園光影文化館",
-      "execution_time": 1.0932,
-      "last_update": "2026-12-25T21:26:48Z"
-    },
-    {
-      "code_name": "NtcArtMuseum",
-      "fullname": "新北市美術館",
-      "execution_time": 1.0891,
-      "last_update": "2026-12-25T21:26:29Z"
-    },
-    {
-      "code_name": "AfmcHall4",
-      "fullname": "桃園藝文廣場",
-      "execution_time": 1.0869,
-      "last_update": "2026-12-25T21:26:07Z"
-    },
-    {
-      "code_name": "FuBonArtMuseum",
-      "fullname": "富邦美術館",
-      "execution_time": 1.0528,
-      "last_update": "2026-12-25T21:27:02Z"
-    },
-    {
-      "code_name": "NTCRI",
-      "fullname": "國立台灣工藝研究發展中心",
-      "execution_time": 1.0089,
-      "last_update": "2026-12-25T21:27:01Z"
-    },
-    {
-      "code_name": "KLook",
-      "fullname": "KLook 客路",
-      "execution_time": 0.9961,
-      "last_update": "2026-12-25T21:24:14Z"
-    },
-    {
-      "code_name": "Mwr",
-      "fullname": "世界宗教博物館",
-      "execution_time": 0.9848,
-      "last_update": "2026-12-25T21:25:22Z"
-    },
-    {
-      "code_name": "NTT",
-      "fullname": "新北市觀光旅遊網",
-      "execution_time": 0.9796,
-      "last_update": "2026-12-25T21:24:22Z"
-    },
-    {
-      "code_name": "Pier2",
-      "fullname": "駁二藝術特區",
-      "execution_time": 0.9759,
-      "last_update": "2026-12-25T21:25:46Z"
-    },
-    {
-      "code_name": "TFam",
-      "fullname": "臺北市立美術館",
-      "execution_time": 0.9399,
-      "last_update": "2026-12-25T21:24:38Z"
-    },
-    {
-      "code_name": "TncMMM",
-      "fullname": "臺灣新文化運動紀念館",
-      "execution_time": 0.8544,
-      "last_update": "2026-12-25T21:25:28Z"
-    },
-    {
-      "code_name": "TaipeiZoo",
-      "fullname": "臺北市立動物園",
-      "execution_time": 0.845,
-      "last_update": "2026-12-25T21:26:16Z"
+      "execution_time": 2.3687,
+      "last_update": "2026-12-26T06:21:12Z"
     },
     {
       "code_name": "TFAI",
       "fullname": "國家電影及視聽文化中心",
-      "execution_time": 0.8366,
-      "last_update": "2026-12-25T21:26:28Z"
+      "execution_time": 2.3045,
+      "last_update": "2026-12-26T06:21:39Z"
+    },
+    {
+      "code_name": "TnamMuseum",
+      "fullname": "臺南市美術館",
+      "execution_time": 2.0798,
+      "last_update": "2026-12-26T06:22:08Z"
+    },
+    {
+      "code_name": "MindSetArt",
+      "fullname": "安卓藝術",
+      "execution_time": 1.9314,
+      "last_update": "2026-12-26T06:23:38Z"
+    },
+    {
+      "code_name": "JuMing",
+      "fullname": "朱銘美術館",
+      "execution_time": 1.9236,
+      "last_update": "2026-12-26T06:22:39Z"
+    },
+    {
+      "code_name": "Culture435",
+      "fullname": "板橋435藝文特區",
+      "execution_time": 1.8733,
+      "last_update": "2026-12-26T06:21:26Z"
+    },
+    {
+      "code_name": "HcccArt",
+      "fullname": "花蓮美術館",
+      "execution_time": 1.852,
+      "last_update": "2026-12-26T06:21:42Z"
+    },
+    {
+      "code_name": "CZH",
+      "fullname": "彰化藝術館",
+      "execution_time": 1.8377,
+      "last_update": "2026-12-26T06:22:21Z"
+    },
+    {
+      "code_name": "TwTc",
+      "fullname": "台北世貿中心",
+      "execution_time": 1.8027,
+      "last_update": "2026-12-26T06:21:33Z"
+    },
+    {
+      "code_name": "HongGah",
+      "fullname": "鳳甲美術館",
+      "execution_time": 1.7524,
+      "last_update": "2026-12-26T06:22:24Z"
+    },
+    {
+      "code_name": "RuoMu",
+      "fullname": "若木藝廊",
+      "execution_time": 1.7363,
+      "last_update": "2026-12-26T06:23:36Z"
+    },
+    {
+      "code_name": "TAM",
+      "fullname": "臺東美術館",
+      "execution_time": 1.6793,
+      "last_update": "2026-12-26T06:22:10Z"
+    },
+    {
+      "code_name": "SoKaArt",
+      "fullname": "索卡藝術中心",
+      "execution_time": 1.6713,
+      "last_update": "2026-12-26T06:23:33Z"
+    },
+    {
+      "code_name": "NTNUArtMuseum",
+      "fullname": "師大美術館",
+      "execution_time": 1.6375,
+      "last_update": "2026-12-26T06:22:27Z"
+    },
+    {
+      "code_name": "HistorySinica",
+      "fullname": "中央研究院-歷史文物陳列館",
+      "execution_time": 1.5793,
+      "last_update": "2026-12-26T06:22:48Z"
+    },
+    {
+      "code_name": "NTCRI",
+      "fullname": "國立台灣工藝研究發展中心",
+      "execution_time": 1.5686,
+      "last_update": "2026-12-26T06:22:18Z"
+    },
+    {
+      "code_name": "KmFa",
+      "fullname": "高雄市立美術館",
+      "execution_time": 1.5544,
+      "last_update": "2026-12-26T06:22:21Z"
+    },
+    {
+      "code_name": "MuseumPost",
+      "fullname": "郵政博物館",
+      "execution_time": 1.5484,
+      "last_update": "2026-12-26T06:22:22Z"
+    },
+    {
+      "code_name": "khm",
+      "fullname": "高雄市立歷史博物館",
+      "execution_time": 1.5466,
+      "last_update": "2026-12-26T06:21:56Z"
+    },
+    {
+      "code_name": "hkm",
+      "fullname": "華岡博物館",
+      "execution_time": 1.5286,
+      "last_update": "2026-12-26T06:21:44Z"
+    },
+    {
+      "code_name": "IOESinica",
+      "fullname": "中央研究院-民族學研究所博物館",
+      "execution_time": 1.487,
+      "last_update": "2026-12-26T06:22:50Z"
+    },
+    {
+      "code_name": "ChiayiMM",
+      "fullname": "嘉義市立博物館",
+      "execution_time": 1.4383,
+      "last_update": "2026-12-26T06:22:42Z"
+    },
+    {
+      "code_name": "Judicial",
+      "fullname": "司法博物館",
+      "execution_time": 1.4349,
+      "last_update": "2026-12-26T06:22:25Z"
+    },
+    {
+      "code_name": "PACT",
+      "fullname": "台北偶戲館",
+      "execution_time": 1.4308,
+      "last_update": "2026-12-26T06:22:17Z"
+    },
+    {
+      "code_name": "AAAArchives",
+      "fullname": "國家發展委員會檔案管理局",
+      "execution_time": 1.4288,
+      "last_update": "2026-12-26T06:21:34Z"
+    },
+    {
+      "code_name": "ChiPoLin",
+      "fullname": "齊柏林空間",
+      "execution_time": 1.4222,
+      "last_update": "2026-12-26T06:21:57Z"
+    },
+    {
+      "code_name": "Tcam",
+      "fullname": "臺中市立美術館",
+      "execution_time": 1.3731,
+      "last_update": "2026-12-26T06:22:44Z"
+    },
+    {
+      "code_name": "OCAM",
+      "fullname": "陽明海洋文化藝術館",
+      "execution_time": 1.2694,
+      "last_update": "2026-12-26T06:22:23Z"
+    },
+    {
+      "code_name": "TaiwanHistorica",
+      "fullname": "國史館臺灣文獻館",
+      "execution_time": 1.2668,
+      "last_update": "2026-12-26T06:22:40Z"
+    },
+    {
+      "code_name": "NTAEC",
+      "fullname": "國立台灣藝術教育館",
+      "execution_time": 1.2324,
+      "last_update": "2026-12-26T06:22:26Z"
+    },
+    {
+      "code_name": "UdnFunLife",
+      "fullname": "udn售票網",
+      "execution_time": 1.2297,
+      "last_update": "2026-12-26T06:21:11Z"
+    },
+    {
+      "code_name": "AfmcHall2",
+      "fullname": "中壢藝術館",
+      "execution_time": 1.2297,
+      "last_update": "2026-12-26T06:21:23Z"
+    },
+    {
+      "code_name": "NMTL",
+      "fullname": "國立臺灣文學館",
+      "execution_time": 1.2172,
+      "last_update": "2026-12-26T06:22:22Z"
+    },
+    {
+      "code_name": "Yatsen",
+      "fullname": "國立國父紀念館",
+      "execution_time": 1.1688,
+      "last_update": "2026-12-26T06:22:19Z"
+    },
+    {
+      "code_name": "CKSMH",
+      "fullname": "中正紀念堂",
+      "execution_time": 1.1482,
+      "last_update": "2026-12-26T06:22:41Z"
+    },
+    {
+      "code_name": "NCPI",
+      "fullname": "國家攝影文化中心",
+      "execution_time": 1.1386,
+      "last_update": "2026-12-26T06:21:54Z"
+    },
+    {
+      "code_name": "NtMofa",
+      "fullname": "國立臺灣美術館",
+      "execution_time": 1.1347,
+      "last_update": "2026-12-26T06:22:19Z"
+    },
+    {
+      "code_name": "MoCaTaipei",
+      "fullname": "台北當代藝術館",
+      "execution_time": 1.109,
+      "last_update": "2026-12-26T06:22:28Z"
+    },
+    {
+      "code_name": "KiShuAn",
+      "fullname": "紀州庵文學森林",
+      "execution_time": 1.0924,
+      "last_update": "2026-12-26T06:22:41Z"
+    },
+    {
+      "code_name": "ttcsec",
+      "fullname": "國立臺東生活美學館",
+      "execution_time": 1.0906,
+      "last_update": "2026-12-26T06:23:30Z"
+    },
+    {
+      "code_name": "PTAM",
+      "fullname": "屏東美術館",
+      "execution_time": 1.0747,
+      "last_update": "2026-12-26T06:22:16Z"
+    },
+    {
+      "code_name": "TFam",
+      "fullname": "臺北市立美術館",
+      "execution_time": 1.0612,
+      "last_update": "2026-12-26T06:22:22Z"
+    },
+    {
+      "code_name": "Nmh",
+      "fullname": "國立歷史博物館",
+      "execution_time": 1.0582,
+      "last_update": "2026-12-26T06:22:20Z"
+    },
+    {
+      "code_name": "Alien",
+      "fullname": "金馬賓館當代美術館",
+      "execution_time": 1.0508,
+      "last_update": "2026-12-26T06:21:31Z"
+    },
+    {
+      "code_name": "IBon",
+      "fullname": "IBon 售票",
+      "execution_time": 1.0467,
+      "last_update": "2026-12-26T06:21:10Z"
+    },
+    {
+      "code_name": "XiZhiTang",
+      "fullname": "羲之堂畫廊",
+      "execution_time": 1.0334,
+      "last_update": "2026-12-26T06:23:32Z"
+    },
+    {
+      "code_name": "NMTH",
+      "fullname": "國立臺灣歷史博物館",
+      "execution_time": 0.9956,
+      "last_update": "2026-12-26T06:23:04Z"
+    },
+    {
+      "code_name": "MoNTUE",
+      "fullname": "北師美術館",
+      "execution_time": 0.9873,
+      "last_update": "2026-12-26T06:21:59Z"
+    },
+    {
+      "code_name": "AfmcHall1",
+      "fullname": "桃園展演中心",
+      "execution_time": 0.9746,
+      "last_update": "2026-12-26T06:22:37Z"
+    },
+    {
+      "code_name": "tncsec",
+      "fullname": "國立臺南生活美學館",
+      "execution_time": 0.9697,
+      "last_update": "2026-12-26T06:22:43Z"
+    },
+    {
+      "code_name": "nhclac",
+      "fullname": "國立新竹生活美學館",
+      "execution_time": 0.9586,
+      "last_update": "2026-12-26T06:22:40Z"
+    },
+    {
+      "code_name": "Nrm",
+      "fullname": "國家鐵道博物館",
+      "execution_time": 0.9279,
+      "last_update": "2026-12-26T06:21:24Z"
+    },
+    {
+      "code_name": "MoMaTainan",
+      "fullname": "臺南國家美術館",
+      "execution_time": 0.926,
+      "last_update": "2026-12-26T06:22:25Z"
+    },
+    {
+      "code_name": "BoPiLiao",
+      "fullname": "剝皮寮歷史街區",
+      "execution_time": 0.9077,
+      "last_update": "2026-12-26T06:21:48Z"
+    },
+    {
+      "code_name": "NtcArtMuseum",
+      "fullname": "新北市美術館",
+      "execution_time": 0.9022,
+      "last_update": "2026-12-26T06:21:40Z"
+    },
+    {
+      "code_name": "AfmcHall5",
+      "fullname": "A8藝文中心",
+      "execution_time": 0.8816,
+      "last_update": "2026-12-26T06:22:00Z"
+    },
+    {
+      "code_name": "YoChangArt",
+      "fullname": "有章藝術博物館",
+      "execution_time": 0.8565,
+      "last_update": "2026-12-26T06:22:17Z"
+    },
+    {
+      "code_name": "ChiayiAM",
+      "fullname": "嘉義市立美術館",
+      "execution_time": 0.8543,
+      "last_update": "2026-12-26T06:22:27Z"
+    },
+    {
+      "code_name": "Mofia",
+      "fullname": "臺中市纖維工藝博物館",
+      "execution_time": 0.8486,
+      "last_update": "2026-12-26T06:22:49Z"
+    },
+    {
+      "code_name": "CLab",
+      "fullname": "台灣當代文化實驗場 C-Lab",
+      "execution_time": 0.8456,
+      "last_update": "2026-12-26T06:23:31Z"
+    },
+    {
+      "code_name": "chcsec",
+      "fullname": "國立彰化生活美學館",
+      "execution_time": 0.8384,
+      "last_update": "2026-12-26T06:22:20Z"
+    },
+    {
+      "code_name": "AfmcHall3",
+      "fullname": "桃園光影文化館",
+      "execution_time": 0.8132,
+      "last_update": "2026-12-26T06:22:05Z"
+    },
+    {
+      "code_name": "KLook",
+      "fullname": "KLook 客路",
+      "execution_time": 0.8121,
+      "last_update": "2026-12-26T06:21:10Z"
+    },
+    {
+      "code_name": "Pier2",
+      "fullname": "駁二藝術特區",
+      "execution_time": 0.8042,
+      "last_update": "2026-12-26T06:22:42Z"
+    },
+    {
+      "code_name": "Tmc",
+      "fullname": "台北流行音樂中心",
+      "execution_time": 0.7943,
+      "last_update": "2026-12-26T06:22:06Z"
+    },
+    {
+      "code_name": "SongShanCulturalPark",
+      "fullname": "松山文創園區",
+      "execution_time": 0.7918,
+      "last_update": "2026-12-26T06:22:28Z"
+    },
+    {
+      "code_name": "AfmcHall4",
+      "fullname": "桃園藝文廣場",
+      "execution_time": 0.7757,
+      "last_update": "2026-12-26T06:23:29Z"
+    },
+    {
+      "code_name": "AfmcHall6",
+      "fullname": "桃園陽光劇場",
+      "execution_time": 0.7725,
+      "last_update": "2026-12-26T06:22:19Z"
+    },
+    {
+      "code_name": "FuBonArtMuseum",
+      "fullname": "富邦美術館",
+      "execution_time": 0.7722,
+      "last_update": "2026-12-26T06:22:19Z"
+    },
+    {
+      "code_name": "NWAC",
+      "fullname": "內惟藝術中心",
+      "execution_time": 0.752,
+      "last_update": "2026-12-26T06:23:34Z"
+    },
+    {
+      "code_name": "NTT",
+      "fullname": "新北市觀光旅遊網",
+      "execution_time": 0.7472,
+      "last_update": "2026-12-26T06:21:17Z"
+    },
+    {
+      "code_name": "KdMoFa",
+      "fullname": "關渡美術館",
+      "execution_time": 0.7423,
+      "last_update": "2026-12-26T06:21:58Z"
+    },
+    {
+      "code_name": "Mwr",
+      "fullname": "世界宗教博物館",
+      "execution_time": 0.7005,
+      "last_update": "2026-12-26T06:22:26Z"
     },
     {
       "code_name": "Cycc",
       "fullname": "中原文創園區",
-      "execution_time": 0.821,
-      "last_update": "2026-12-25T21:26:57Z"
+      "execution_time": 0.6505,
+      "last_update": "2026-12-26T06:22:15Z"
+    },
+    {
+      "code_name": "TncMMM",
+      "fullname": "臺灣新文化運動紀念館",
+      "execution_time": 0.6287,
+      "last_update": "2026-12-26T06:22:29Z"
+    },
+    {
+      "code_name": "TaipeiZoo",
+      "fullname": "臺北市立動物園",
+      "execution_time": 0.5779,
+      "last_update": "2026-12-26T06:21:24Z"
     },
     {
       "code_name": "ArtistVillage",
       "fullname": "寶藏巖國際藝術村",
-      "execution_time": 0.8156,
-      "last_update": "2026-12-25T21:24:29Z"
-    },
-    {
-      "code_name": "Dac99",
-      "fullname": "99度藝術中心",
-      "execution_time": 0.6294,
-      "last_update": "2026-12-25T21:27:07Z"
-    },
-    {
-      "code_name": "GaCc",
-      "fullname": "中華文化總會",
-      "execution_time": 0.5539,
-      "last_update": "2026-12-25T21:24:22Z"
+      "execution_time": 0.5598,
+      "last_update": "2026-12-26T06:22:21Z"
     },
     {
       "code_name": "RedHouse",
       "fullname": "西門紅樓",
-      "execution_time": 0.5354,
-      "last_update": "2026-12-25T21:26:36Z"
-    },
-    {
-      "code_name": "ShungYeArt",
-      "fullname": "順益台灣美術館",
-      "execution_time": 0.4961,
-      "last_update": "2026-12-25T21:26:44Z"
-    },
-    {
-      "code_name": "n228mm",
-      "fullname": "二二八國家紀念館",
-      "execution_time": 0.4007,
-      "last_update": "2026-12-25T21:25:15Z"
+      "execution_time": 0.5563,
+      "last_update": "2026-12-26T06:21:49Z"
     },
     {
       "code_name": "OpenTix",
       "fullname": "兩廳院生活文化",
-      "execution_time": 0.2881,
-      "last_update": "2026-12-25T21:24:13Z"
+      "execution_time": 0.4887,
+      "last_update": "2026-12-26T06:21:10Z"
+    },
+    {
+      "code_name": "Dac99",
+      "fullname": "99度藝術中心",
+      "execution_time": 0.4781,
+      "last_update": "2026-12-26T06:23:33Z"
+    },
+    {
+      "code_name": "n228mm",
+      "fullname": "二二八國家紀念館",
+      "execution_time": 0.4562,
+      "last_update": "2026-12-26T06:22:24Z"
+    },
+    {
+      "code_name": "ShungYeArt",
+      "fullname": "順益台灣美術館",
+      "execution_time": 0.4409,
+      "last_update": "2026-12-26T06:21:58Z"
+    },
+    {
+      "code_name": "GaCc",
+      "fullname": "中華文化總會",
+      "execution_time": 0.3732,
+      "last_update": "2026-12-26T06:21:18Z"
+    },
+    {
+      "code_name": "WhiteStone",
+      "fullname": "白石畫廊",
+      "execution_time": 0.2905,
+      "last_update": "2026-12-26T06:23:31Z"
     },
     {
       "code_name": "YiYun",
       "fullname": "異雲書屋",
-      "execution_time": 0.1569,
-      "last_update": "2026-12-25T21:27:13Z"
+      "execution_time": 0.1715,
+      "last_update": "2026-12-26T06:23:36Z"
     },
     {
       "code_name": "HCAM",
       "fullname": "新竹市美術館",
-      "execution_time": 0.0316,
-      "last_update": "2026-12-25T21:27:00Z"
+      "execution_time": 0.0888,
+      "last_update": "2026-12-26T06:22:18Z"
     },
     {
       "code_name": "Tcm",
       "fullname": "臺南市立博物館",
       "execution_time": 0.0,
-      "last_update": "2026-12-25T21:27:02Z"
+      "last_update": "2026-12-26T06:22:18Z"
     }
   ],
   "total_runners": 114,
-  "total_execution_time": 843.0842,
-  "avg_execution_time": 7.3955,
-  "max_execution_time": 78.31,
+  "total_execution_time": 704.4364,
+  "avg_execution_time": 6.1793,
+  "max_execution_time": 73.4681,
   "min_execution_time": 0.0
 }
