@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T04:54:25.234093+08:00",
+  "updated": "2026-12-28T15:09:29.891058+08:00",
   "items": [
     {
       "title": "恐龍大復活關渡探險樂園 關渡碼頭貨櫃市集",
@@ -336,6 +336,428 @@
       "source_url": "https://tm.ccl.ttct.edu.tw/ExhibitionsDetailC004100.php?Cond=4adb48b1-1b9c-4bdb-802d-fb9670112a25&appname=ExhibitionsList4101",
       "tags": null,
       "UUID": "a5dc9cde74e457338e75e97c47cb5855"
+    },
+    {
+      "title": "六張犁肖像交換計畫成果紀念展",
+      "date": "2027-01-02 ~ 2027-02-14",
+      "date_info": {
+        "start": "2027-01-02",
+        "end": "2027-02-14",
+        "type": 0
+      },
+      "address": "親山時光-公共藝術社區工作站",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB014ZNCzM3fK5ffl%2BJtHrsxnG9OtgNH%2FmLNpQueC3vITREYIwHaz4ShdnWHnXnfwRZ57NXjb4LMBJIYTTBhPOIUFY%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=69e42709-4dad-4037-988c-af09d22def41&PageIndex=1&PageType=1",
+      "tags": null,
+      "UUID": "fadf3802221a5f878e6d1fb2379c9610"
+    },
+    {
+      "title": "愛染·湧泉：許悔之的茶染畫",
+      "date": "2026-12-19 ~ 2027-01-16",
+      "date_info": {
+        "start": "2026-12-19",
+        "end": "2027-01-16",
+        "type": 0
+      },
+      "address": "日升月鴻畫廊 Ever Harvest Art Gallery 台北市大安區仁愛路四段115號1樓",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB01%2FUCNcpI3eXscyNK8d2vNPiuQJ%2FITXWWiXSiLfns0zrdLCtjUJgf%2FU3fUAQ92O8xwif4hFj4VaIgIEoo3KmLWgw%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=c80d5b00-c2bb-425a-96e8-a196ef34ff9c&PageIndex=2&PageType=1",
+      "tags": null,
+      "UUID": "a65213de30745b8ebf2d8654d70c69a9"
+    },
+    {
+      "title": "《花的姿態》程予希 個展 Lyan Chen - Solo Exhibition",
+      "date": "2026-12-18 ~ 2027-02-13",
+      "date_info": {
+        "start": "2026-12-18",
+        "end": "2027-02-13",
+        "type": 0
+      },
+      "address": "當代一畫廊",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB01%2Fd%2B%2BM8K%2BDD7XHqp561zKIPNtm5k6%2BrBm7kd6WttMb%2BCINH12BNPUFfNu86CkZF3Z6tS2Oi5C5ViYQ31InJyPBQ%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=2e2c694d-0b48-4f9f-b651-480462a8447e&PageIndex=2&PageType=1",
+      "tags": null,
+      "UUID": "cf073c82db9558cc9d134814e889583a"
+    },
+    {
+      "title": "布丁狗 30 周年快閃店",
+      "date": "2026-12-30 ~ 2027-03-01",
+      "date_info": {
+        "start": "2026-12-30",
+        "end": "2027-03-01",
+        "type": 0
+      },
+      "address": "松山文創園區 南向製菸工廠西側",
+      "figure": "https://www.songshanculturalpark.org/gallery/1798426740_2a7c5e8dbd393aa827de.jpg",
+      "source_url": "https://www.songshanculturalpark.org/exhibition/activity/32e617bd-f3a0-4e51-bb57-bf08c3b670d4",
+      "tags": null,
+      "UUID": "a76ab726de7a5db2b9fa523ade8dedf3"
+    },
+    {
+      "title": "排球少年!!動畫10週年紀念展IMMERSIVE EXHIBITION",
+      "date": "2026-12-25 ~ 2027-03-28",
+      "date_info": {
+        "start": "2026-12-25",
+        "end": "2027-03-28",
+        "type": 0
+      },
+      "address": "松山文創園區 多功能展演廳",
+      "figure": "https://tour.ibon.com.tw/allticket-prod/media/5fd87787-f501-4c1d-b385-e947a6621aea.jpg",
+      "source_url": "https://tour.ibon.com.tw/event/6acde3ec24345e364c2dc7d2",
+      "tags": null,
+      "UUID": "4e78ca84e5c35bf68c5e9f63500c95d3"
+    },
+    {
+      "title": "AAWA亞洲動物福利協會【亞洲寵物博物館－小獸醫生命教育】",
+      "date": "2026-01-01 ~ 2027-12-31",
+      "date_info": {
+        "start": "2026-01-01",
+        "end": "2027-12-31",
+        "type": 0
+      },
+      "address": "台北市內湖區舊宗路一段30巷13號2樓，全國動物醫院台北分院樓上，近潭美國小",
+      "figure": "https://tour.ibon.com.tw/allticket-prod/media/66c1510c-8a9d-4430-9d9f-699d49cbb28c.jpg",
+      "source_url": "https://tour.ibon.com.tw/event/64b7a894770c7f43ceaa021a",
+      "tags": null,
+      "UUID": "271d32fb95b55f21b0272b0709f05ea0"
+    },
+    {
+      "title": "2027濕地日坔市集－一方水土 萬種生活",
+      "date": "2027-01-08 ~ 2027-01-09",
+      "date_info": {
+        "start": "2027-01-08",
+        "end": "2027-01-09",
+        "type": 0
+      },
+      "address": "華山劇場/忠孝三角",
+      "figure": "https://files.huashan1914.com/thumbnails/(26-1222)坔市集Banner.jpg",
+      "source_url": "https://www.huashan1914.com/exhibition/2027濕地日坔市集－一方水土 萬種生活",
+      "tags": [
+        "活動"
+      ],
+      "UUID": "1b815e036b9c5647ae1dae2a2c5b4c6d"
+    },
+    {
+      "title": "《茶脈流轉：一盞茶的濃・淡・新》",
+      "date": "2026-01-17 ~ 2026-12-31",
+      "date_info": {
+        "start": "2026-01-17",
+        "end": "2026-12-31",
+        "type": 0
+      },
+      "address": "新芳春茶行",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB01z2dxzzwOHTz1ZVGgBH5jjxWIA6XERs9kaGKsqeAAu9I2i3lOedTheDMBDOm7%2BlfrSW4gkjaOJSPJyILnJVKOsw%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=2411c859-c38c-4913-9d4f-f81f5b637745&PageIndex=7&PageType=1",
+      "tags": null,
+      "UUID": "7c3df709db7650108a44d98766043746"
+    },
+    {
+      "title": "「借景」林煒翔",
+      "date": "2027-01-16 ~ 2027-02-27",
+      "date_info": {
+        "start": "2027-01-16",
+        "end": "2027-02-27",
+        "type": 0
+      },
+      "address": "安卓藝術",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB01%2BzHyS2eUAGWuxEXMs7ZNFs8OCtV6oh9LuTLj%2BQtgYKc3CbzEhxXSoJ%2FjYnueb9I0Q0K%2B%2FghK9PpkvfsNcLfGHs%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=3b4bdbca-9e5d-4aec-b3dd-b6a465935903&PageIndex=3&PageType=1",
+      "tags": null,
+      "UUID": "e9f6a842ef6851d292fb125d226befbe"
+    },
+    {
+      "title": "麥可．克雷格－馬丁：日常．解碼",
+      "date": "2026-10-03 ~ 2027-03-07",
+      "date_info": {
+        "start": "2026-10-03",
+        "end": "2027-03-07",
+        "type": 0
+      },
+      "address": "高雄市立美術館",
+      "figure": "https://tour.ibon.com.tw/allticket-prod/media/393ea604-83d3-4dfa-967d-47b07b18ff05.jpg",
+      "source_url": "https://tour.ibon.com.tw/event/6a82c75c13ccaa2ee71a8f16",
+      "tags": null,
+      "UUID": "8366f6cf2d9252ef8aa4f5443dfa228f"
+    },
+    {
+      "title": "古蹟探祕—勸業銀行舊廈古蹟修復常設展",
+      "date": "2021-11-15 ~ 2026-12-31",
+      "date_info": {
+        "start": "2021-11-15",
+        "end": "2026-12-31",
+        "type": 0
+      },
+      "address": "臺博館古生物館",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB01yw8AbGlLnjTM%2BFt4uXYmGNF8eqIlmQbSAeypp8oN8Zc8PZmb6S7P63XD0nEBETM0A%3D%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=c30b5c88-a6bb-4571-a20f-61ef20da2a69&PageIndex=8&PageType=1",
+      "tags": null,
+      "UUID": "3ea6633de671560e9b36c98718239019"
+    },
+    {
+      "title": "TCIA:虛實殘影",
+      "date": "2026-11-14 ~ 2027-01-09",
+      "date_info": {
+        "start": "2026-11-14",
+        "end": "2027-01-09",
+        "type": 0
+      },
+      "address": "米豆藝術空間",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB0197NviFHnjfr0NNmzV8D5QyPrJeoY4HNkBeiXY4izdvsy%2BTfhBw%2FEnxsW9TCxn2TJh1jMZqTbuO3jRLOVU7V5lQ%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=23977ff7-6186-42bb-8118-e767e2203956&PageIndex=4&PageType=1",
+      "tags": null,
+      "UUID": "00f68088f6185bd8bb10ceee1b6458df"
+    },
+    {
+      "title": "學美 CONNECTING",
+      "date": "2026-11-10 ~ 2027-02-14",
+      "date_info": {
+        "start": "2026-11-10",
+        "end": "2027-02-14",
+        "type": 0
+      },
+      "address": "台灣設計館 03 展間",
+      "figure": "https://www.songshanculturalpark.org/gallery/1793241312_a0d2b8265d67fcf24db5.jpg",
+      "source_url": "https://www.songshanculturalpark.org/exhibition/activity/c6a5baf4-98fe-46b0-afac-9b7d9b3474be",
+      "tags": null,
+      "UUID": "7e9413085c825507ac20ff62c9738c33"
+    },
+    {
+      "title": "《聲之形·萬象共振 2027 CHOI SORI 崔索里 臺灣首展》",
+      "date": "2027-01-09 ~ 2027-03-01",
+      "date_info": {
+        "start": "2027-01-09",
+        "end": "2027-03-01",
+        "type": 0
+      },
+      "address": null,
+      "figure": "https://cycc.org.tw/sites/default/files/banner/CHOI%20SORI%202027%E5%80%8B%E5%B1%95_%E4%B8%AD%E5%8E%9F%E6%96%87%E5%89%B5%E5%9C%92%E5%8D%80%E5%AE%98%E7%B6%B2_1920x960px.jpg",
+      "source_url": "https://cycc.org.tw/zh-hant/2027_CHOI_SORI_solo_exhibition",
+      "tags": null,
+      "UUID": "bbf32d5e438359169709d9520670201a"
+    },
+    {
+      "title": "一張照片的故事 —— 卜茲 個展",
+      "date": "2026-12-09 ~ 2027-01-09",
+      "date_info": {
+        "start": "2026-12-09",
+        "end": "2027-01-09",
+        "type": 0
+      },
+      "address": "異雲書屋",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB0137FpD1m0V70zmwx88KVNJ0IQSvIBIx2VskFpFQL1mSbaqXS3umBUi77eJIJJqf8dp5Bu%2FFshRXLRgNsPuovQeQ%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=7b6d844c-3602-4f3f-8bdd-afff5ed85d96&PageIndex=3&PageType=1",
+      "tags": null,
+      "UUID": "3fed1ba486a25545943ee81a7bbacd09"
+    },
+    {
+      "title": "敦煌壁畫常設展",
+      "date": "2023-05-20 ~ 2026-12-31",
+      "date_info": {
+        "start": "2023-05-20",
+        "end": "2026-12-31",
+        "type": 0
+      },
+      "address": "胡克敏紀念館",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB015zUDof%2Fc1T1wZA36QWU01G4j14%2BGksIJWVzSPKDVKbTdFWRTdkVGhXVjWH4gtSGtDxvbX5jZGb182AXy416eKg%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=04ec255a-45da-4c4f-a5ba-003f06fe90aa&PageIndex=8&PageType=1",
+      "tags": null,
+      "UUID": "9d7b1c4b325e52f2a8dd2d372e70c019"
+    },
+    {
+      "title": "《Oh My尬！》IP插畫展",
+      "date": "2027-01-15 ~ 2027-03-14",
+      "date_info": {
+        "start": "2027-01-15",
+        "end": "2027-03-14",
+        "type": 0
+      },
+      "address": null,
+      "figure": "https://cycc.org.tw/sites/default/files/banner/%E3%80%8AOh%20My%E5%B0%AC%EF%BC%81%E3%80%8BIP%E6%8F%92%E7%95%AB%E5%B1%95%2005_%E5%9C%92%E5%8D%80%E5%AE%98%E7%B6%B2.jpg",
+      "source_url": "https://cycc.org.tw/zh-hant/Oh_My_Awkward_IP_Illustration_Exhibition",
+      "tags": null,
+      "UUID": "ae816941e3db5bdcbeccd0a4db73ce2c"
+    },
+    {
+      "title": "國家地理影像方舟20週年特展",
+      "date": "2026-12-25 ~ 2027-04-06",
+      "date_info": {
+        "start": "2026-12-25",
+        "end": "2027-04-06",
+        "type": 0
+      },
+      "address": "華山1914文創園區 東2C、D館",
+      "figure": "https://tour.ibon.com.tw/allticket-prod/media/827a531e-089f-44b8-b7b2-69d4dfaaf0bb.jpg",
+      "source_url": "https://tour.ibon.com.tw/event/6ad5b477c3c71f55c2d2e433",
+      "tags": null,
+      "UUID": "3c7d0dbaec7e5c399e1ab6cd7b3a1ccc"
+    },
+    {
+      "title": "膽大黨Animation Works展",
+      "date": "2026-12-25 ~ 2027-04-06",
+      "date_info": {
+        "start": "2026-12-25",
+        "end": "2027-04-06",
+        "type": 0
+      },
+      "address": "華山1914文創園區 東2A、B館",
+      "figure": "https://tour.ibon.com.tw/allticket-prod/media/db2ed187-c0b4-4db6-a270-15691adc2ce7.jpg",
+      "source_url": "https://tour.ibon.com.tw/event/6ae047073e02024544d0e86a",
+      "tags": null,
+      "UUID": "6cded67767d95422ac4adfa97fab411c"
+    },
+    {
+      "title": "凝白之境──德化白瓷典藏展",
+      "date": "2027-01-06 ~ 2027-01-16",
+      "date_info": {
+        "start": "2027-01-06",
+        "end": "2027-01-16",
+        "type": 0
+      },
+      "address": "有章藝術博物館二樓",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB01%2FNXKMG7e0uu88bLEOrcgWlOJhO8t8kkO6h7WDVsck%2BnAV5XDyLzEPNRXCp94b1yXYdYqvlB4FhIM9bTyO9OkrA%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=88cafb31-eb34-44be-9c38-6f777a3e4d04&PageIndex=1&PageType=1",
+      "tags": null,
+      "UUID": "ec90db34d557589eaa4c9b223f78cd7a"
+    },
+    {
+      "title": "《安娜史塔希亞 · 薩莫伊洛娃：影像的氣候》（Anastasia Samoylova: The Climate of Images）",
+      "date": "2026-10-16 ~ 2027-01-10",
+      "date_info": {
+        "start": "2026-10-16",
+        "end": "2027-01-10",
+        "type": 0
+      },
+      "address": "《安娜史塔希亞 · 薩莫伊洛娃：影像的氣候》（Anastasia Samoylova: The Climate of Images）",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB013pGQr8jj%2F7v9LgPgPBkEbNMgNm8IlI7BZMj%2BNGPmEFRYWgZ4PP5uGNCtILsfVywa13Xm8cSPv%2FY5BN4rMLBzyM%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=450fa935-4027-44bb-8453-f3d755e93290&PageIndex=5&PageType=1",
+      "tags": null,
+      "UUID": "0dea03a4fb92599d81e47600b08c698e"
+    },
+    {
+      "title": "《當代主義狗：李兆起個展》",
+      "date": "2026-10-16 ~ 2027-01-10",
+      "date_info": {
+        "start": "2026-10-16",
+        "end": "2027-01-10",
+        "type": 0
+      },
+      "address": "關渡美術館",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB019aavQjQcCBy3Loue42twyBLujAam5GqknFgmqIA2Y7Dzqm8otx53bqmNNaugKaOZABPmIct%2FYMopAGaCQ%2FsYtg%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=7b46383b-2668-46f0-b857-75b8f7b70394&PageIndex=5&PageType=1",
+      "tags": null,
+      "UUID": "fe11244c9f19551998fd775b71575897"
+    },
+    {
+      "title": "發現臺灣-重訪臺灣博物學與博物學家的年代",
+      "date": null,
+      "date_info": {
+        "start": null,
+        "end": null,
+        "type": 2
+      },
+      "address": null,
+      "figure": "https://event.culture.tw/mocweb/reg/userFiles/NTM/JpgFile/01/90084/90084.jpg",
+      "source_url": "https://event.culture.tw/mocweb/reg/NTM/Detail.init.ctr?actId=90084",
+      "tags": null,
+      "UUID": "2933fb6136e754268eedaa1b4f11f43a"
+    },
+    {
+      "title": "MGA POP-UP STORE“POPS”in TAIPEI",
+      "date": "2027-01-08 ~ 2027-01-10",
+      "date_info": {
+        "start": "2027-01-08",
+        "end": "2027-01-10",
+        "type": 0
+      },
+      "address": "松山文創園區 巴洛克花園",
+      "figure": "https://www.songshanculturalpark.org/gallery/1798425333_71b5926fde79af10eea8.jpg",
+      "source_url": "https://www.songshanculturalpark.org/exhibition/activity/8d399b59-2bdd-45aa-adde-a5d485b1b095",
+      "tags": null,
+      "UUID": "e4e4fde109dc530ba32fad1517d20d74"
+    },
+    {
+      "title": "【特展預告】一座博物館的誕生：藝術化世十年探索與實踐",
+      "date": "2026-08-04 ~ 2027-05-23",
+      "date_info": {
+        "start": "2026-08-04",
+        "end": "2027-05-23",
+        "type": 0
+      },
+      "address": "中台世界博物館",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB010%2FuZXeDVjx%2FZkcI1B5I2fHy5q4erPsK91YBsWzeUiazdEMZN5PDdpZqIpO7x3BlfN9KTOGbnJiR4A3ARDErLuo%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=0b034850-692c-442f-9e31-18c344617ac3&PageIndex=6&PageType=1",
+      "tags": null,
+      "UUID": "3f838b6f50a859ed84d5df01f0861de5"
+    },
+    {
+      "title": "排球少年!!動畫10週年紀念展 IMMERSIVE EXHIBITION",
+      "date": "2026-12-25 ~ 2027-03-28",
+      "date_info": {
+        "start": "2026-12-25",
+        "end": "2027-03-28",
+        "type": 0
+      },
+      "address": "松山文創園區多功能展演廳",
+      "figure": "https://s3.resource.opentix.life/upload/program/1798439145858JbeBIBPORF.jpeg",
+      "source_url": "https://www.opentix.life/event/2114976362824007681",
+      "tags": null,
+      "UUID": "802db911a46d5e92a434777c9e2b1c04"
+    },
+    {
+      "title": "「藝趣蟾蜍山」創齡藝術共融成果展",
+      "date": "2026-01-01 ~ 2026-12-31",
+      "date_info": {
+        "start": "2026-01-01",
+        "end": "2026-12-31",
+        "type": 0
+      },
+      "address": "蟾蜍山大客廳（週一固定休館）",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB01%2BVAWFB2potwqekgHcyE835AhPiCysz7xaJyVBqTUNMHJNpj8V5wXv6s1zY7HDb7kQ%3D%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=fc9c95f1-61f8-4467-bcbf-99532349e74d&PageIndex=7&PageType=1",
+      "tags": null,
+      "UUID": "1595464853e459d2b61e10db7b0c96e7"
+    },
+    {
+      "title": "【我們如何成為現在的樣子】東亞世界的歷史時刻",
+      "date": "2026-11-23 ~ 2027-06-18",
+      "date_info": {
+        "start": "2026-11-23",
+        "end": "2027-06-18",
+        "type": 0
+      },
+      "address": "國立清華大學 捷英文物館",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB01wTlF7AN5UwkiBHJNlqQZ3CEu29FSXhVJ%2FravisyHHlR9z%2Bxljbt9%2BNmB4z%2FX%2BA%2BTCSGnm8cJvw%2FUPcJ5TrFJMY%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=4285172c-b579-40be-b73a-2cada1e9bc8b&PageIndex=4&PageType=1",
+      "tags": null,
+      "UUID": "22273ed512805e8aab801ad33597b52a"
+    },
+    {
+      "title": "農民郵曆－方寸農情特展",
+      "date": "2027-01-09 ~ 2027-07-11",
+      "date_info": {
+        "start": "2027-01-09",
+        "end": "2027-07-11",
+        "type": 0
+      },
+      "address": "郵政博物館臺北館",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB01wfTddSgyH1IJaI5KWJAGJx7KjOw%2FGx8upgTbTd8QApKLQdBoivKOljBaps8X0sI%2BD8cIZl60aA7lzH65imKxjY%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=25432ed5-4168-4463-856e-e47da7c0e5f4&PageIndex=2&PageType=1",
+      "tags": null,
+      "UUID": "09991d16dd805f3db182fddabd6b6cae"
+    },
+    {
+      "title": "第四屆台積電硬筆書法大賞得獎作品特展",
+      "date": "2026-08-29 ~ 2026-12-31",
+      "date_info": {
+        "start": "2026-08-29",
+        "end": "2026-12-31",
+        "type": 0
+      },
+      "address": "孫運璿科技‧人文紀念館",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB01xGnrZ%2FcBvnfBQ1L50%2BF6%2F0ODI%2FArcwtp3KMA46e13nkbXDbEKwHgMUw0vsdHDfJLnhga2S0vohTnCQdOD9ihsU%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=a230536f-e8b8-400d-a974-44ff3c6483a0&PageIndex=6&PageType=1",
+      "tags": null,
+      "UUID": "68dbd9011a9752b9b81a3e38d0e71071"
     }
   ]
 }
