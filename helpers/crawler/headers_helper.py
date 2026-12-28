@@ -1,12 +1,6 @@
 import secrets
 
-from fake_useragent import UserAgent
-
-UA = UserAgent(
-    browsers="Firefox",
-    os=["Windows", "Linux", "Ubuntu", "Chrome OS", "Mac OS X"],
-    platforms="desktop",
-)
+import ua_generator
 
 
 def generate_headers(
@@ -19,10 +13,21 @@ def generate_headers(
     not_use_user_agent: bool = False,
     content_type_use_json: bool | None = False,
 ) -> dict:
+    ua = ua_generator.generate(
+        device="desktop",
+        platform=[
+            "windows",
+            "macos",
+            "linux",
+        ],
+        browser=[
+            "firefox",
+        ],
+    )
+
     this_header = {
-        "user-agent": UA.firefox,
         "dnt": "1",
-    }
+    } | ua.headers.get()
     if not_use_user_agent:
         this_header.pop("user-agent")
 
