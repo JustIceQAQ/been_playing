@@ -13,14 +13,17 @@ class NewTaipeiCity(Enum):
 
     @property
     def banqiao_65000010(self) -> Location:
+        """新北市 板橋區"""
         return Location(city=self.value, area=Name(name="板橋區", code="65000010"))
 
     @property
     def sanchong_65000020(self) -> Location:
+        """新北市 三重區"""
         return Location(city=self.value, area=Name(name="三重區", code="65000020"))
 
     @property
     def zhonghe_65000030(self) -> Location:
+        """新北市 中和區"""
         return Location(city=self.value, area=Name(name="中和區", code="65000030"))
 
     @property

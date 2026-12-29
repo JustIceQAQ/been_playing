@@ -100,6 +100,7 @@
         - [新北市立十三行博物館](https://www.sshm.ntpc.gov.tw/) `SSHM`
         - [府中15](https://www.fuzhong15.ntpc.gov.tw) `FuZhong15`
         - [新莊文化藝術中心](https://www.artcenter.ntpc.gov.tw/) `XZCAC`
+        - [新北市藝文中心](https://www.artcenter.ntpc.gov.tw/) `NTPCArtCenter`
     - 桃園市
         - [桃園市立大溪木藝生態博物館](https://wem.tycg.gov.tw/) `TyCg`
         - [桃園展演中心](https://www.afmc.gov.tw/Activity?c3=hall1&c5=performance1) `AfmcHall1`
