@@ -73,6 +73,7 @@ from .museums.ntm.script import NtmRunner
 from .museums.ntmofa import NtMofaRunner
 from .museums.ntnu_art_museum.script import NTNUArtMuseumRunner
 from .museums.ntpc.script import NTPCRunner
+from .museums.ntpcartcenter import NTPCArtCenterRunner
 from .museums.ntsec.script import NtSecRunner
 from .museums.ocam.script import OCAMRunner
 from .museums.pact import PactRunner
@@ -223,6 +224,7 @@ MUSEUMS_RUNNERS = {
     XZCACRunner,
     TaiwanHistoricaRunner,
     JudicialRunner,
+    NTPCArtCenterRunner,
 }
 
 GALLERIES_RUNNERS = {
