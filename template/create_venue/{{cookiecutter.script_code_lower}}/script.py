@@ -6,6 +6,7 @@ from app.{{cookiecutter.target_sub_directory}}.{{cookiecutter.script_code_lower}
 from app.{{cookiecutter.target_sub_directory}}.{{cookiecutter.script_code_lower}}.social_media import {{cookiecutter.script_code}}SocialMedia
 from helpers.crawler.headers_helper import generate_headers
 from helpers.utils_helper import month_3
+from helpers.runner.helper import RunnerInit
 
 {% set venue_type = "" %}
 {% if cookiecutter.target_sub_directory == "museums" %}
@@ -34,6 +35,7 @@ from helpers.utils_helper import month_3
 
 {% if cookiecutter.translation == "Selectolax" %}
 {% set translation_type = "SelectolaxTranslation" %}
+from helpers.translation.selectolax import SelectolaxTranslation
 {% set fetch_parsed_return_type = "LexborNode" %}
 
 {% elif cookiecutter.translation == "BeautifulSoup4" %}
