@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T00:55:20.095244+08:00",
+  "updated": "2027-01-02T14:58:12.680411+08:00",
   "items": [
     {
       "title": "恐龍大復活關渡探險樂園 關渡碼頭貨櫃市集",
@@ -4830,6 +4830,510 @@
       "source_url": "https://cultureexpress.taipei/Event/C000003?ID=0b1ca97f-16f4-4e28-9c5d-968365f94e46&PageIndex=7&PageType=1",
       "tags": null,
       "UUID": "aed0a7b10b0a5a9ab8b38c2b0d515b69"
+    },
+    {
+      "title": "高雄市立美術館特展《麥可．克雷格-馬丁：日常・解碼》",
+      "date": "2027-01-02 ~ 2027-03-07",
+      "date_info": {
+        "start": "2027-01-02",
+        "end": "2027-03-07",
+        "type": 0
+      },
+      "address": "高雄",
+      "figure": "https://res.klook.com/image/upload/poster_326x460_cdiseu.png",
+      "source_url": "https://www.klook.com/zh-TW/activity/232542-kaohsiung-museum-of-fine-arts-special-exhibition-michael-craig-martin-decoding-the-everyday/",
+      "tags": null,
+      "UUID": "bbd768741ac956d6b5bd3402c8937512"
+    },
+    {
+      "title": "國家地理影像方舟20週年特展",
+      "date": "2027-01-02 ~ 2027-04-06",
+      "date_info": {
+        "start": "2027-01-02",
+        "end": "2027-04-06",
+        "type": 0
+      },
+      "address": "台北",
+      "figure": "https://res.klook.com/image/upload/Photo_Ark_Klook_活動首圖_326x460_bj5w2t.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/243151-national-geographic-photo-ark-20th-anniversary-exhibition/",
+      "tags": null,
+      "UUID": "213e2603c5435acc81ea54905910457f"
+    },
+    {
+      "title": "愛染·湧泉：許悔之的茶染畫",
+      "date": "2026-12-19 ~ 2027-01-16",
+      "date_info": {
+        "start": "2026-12-19",
+        "end": "2027-01-16",
+        "type": 0
+      },
+      "address": "日升月鴻畫廊 Ever Harvest Art Gallery 台北市大安區仁愛路四段115號1樓",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB01%2FUCNcpI3eXscyNK8d2vNPiuQJ%2FITXWWiXSiLfns0zrdLCtjUJgf%2FU3fUAQ92O8xwif4hFj4VaIgIEoo3KmLWgw%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=c80d5b00-c2bb-425a-96e8-a196ef34ff9c&PageIndex=3&PageType=1",
+      "tags": null,
+      "UUID": "02a034aef89a541a8a6b4facda50ac88"
+    },
+    {
+      "title": "《你的愛有幾KURT？》Kurt Wu 十週年展覽：十週年展覽限定盒玩公仔（含展覽入場券）",
+      "date": "2027-01-31 ~ 2027-03-14",
+      "date_info": {
+        "start": "2027-01-31",
+        "end": "2027-03-14",
+        "type": 0
+      },
+      "address": "台北",
+      "figure": "https://res.klook.com/image/upload/Klook_展演首頁_直式__改_xgrgec.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/258243-kurt-wu-10-years-anniversary/",
+      "tags": null,
+      "UUID": "a16c26cbc79959dfb59e4fc35bc8f479"
+    },
+    {
+      "title": "COMPUTEX TAIPEI",
+      "date": "2027-06-01 ~ 2027-06-04",
+      "date_info": {
+        "start": "2027-06-01",
+        "end": "2027-06-04",
+        "type": 0
+      },
+      "address": "南港展覽館2館南港展覽館1館世貿一館",
+      "figure": null,
+      "source_url": "http://www.computextaipei.com.tw",
+      "tags": null,
+      "UUID": "093e1056812958899a1c1edf9f5aa670"
+    },
+    {
+      "title": "勤美術館2026冬季展《After the Rain》",
+      "date": "2027-01-03 ~ 2027-03-01",
+      "date_info": {
+        "start": "2027-01-03",
+        "end": "2027-03-01",
+        "type": 0
+      },
+      "address": "台中",
+      "figure": "https://res.klook.com/image/upload/勤美術館_-_2026冬季展覽_-_宣傳物_-_Klook_banner_02_326_460px_早鳥_hhl22o.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/240021-after-the-rain/",
+      "tags": null,
+      "UUID": "1b3274cd22715432b0227bba1de8b926"
+    },
+    {
+      "title": "死亡筆記本《正義的對決》沉浸體驗展",
+      "date": "2027-01-02 ~ 2027-04-06",
+      "date_info": {
+        "start": "2027-01-02",
+        "end": "2027-04-06",
+        "type": 0
+      },
+      "address": "台北",
+      "figure": "https://res.klook.com/image/upload/02_Klook_展演首頁_直式__死筆KlooK-BN_424x592px_1_s3gg9w.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/247673-death-note-the-battle-of-justice-immersive-experience-exhibition/",
+      "tags": null,
+      "UUID": "f031ecd450795d8faa9b23f5e2b1241d"
+    },
+    {
+      "title": "POP! POP! POP! 流行音樂互動展 - 高雄流行音樂中心",
+      "date": "2027-01-02 ~ 2027-06-30",
+      "date_info": {
+        "start": "2027-01-02",
+        "end": "2027-06-30",
+        "type": 0
+      },
+      "address": "高雄",
+      "figure": "https://res.klook.com/image/upload/常設展klook_326x460_frshdr.png",
+      "source_url": "https://www.klook.com/zh-TW/activity/87496-pop-pop-pop-an-interactive-journey/",
+      "tags": null,
+      "UUID": "dcfe5b9b69a35524b492e090c7b08d96"
+    },
+    {
+      "title": "2027台北設計玩創意文具展·台北國際玩具設計展",
+      "date": "2027-01-22 ~ 2027-01-25",
+      "date_info": {
+        "start": "2027-01-22",
+        "end": "2027-01-25",
+        "type": 0
+      },
+      "address": "台北",
+      "figure": "https://res.klook.com/image/upload/klook_424x592_swrxuu.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/263411-2027-toplink-creaspark-expo/",
+      "tags": null,
+      "UUID": "2ab20bac50a25d809ac310d3ce7da1e9"
+    },
+    {
+      "title": "排球少年 ! ! 動畫10週年紀念展 IMMERSIVE EXHIBITION",
+      "date": "2027-01-02 ~ 2027-03-28",
+      "date_info": {
+        "start": "2027-01-02",
+        "end": "2027-03-28",
+        "type": 0
+      },
+      "address": "台北",
+      "figure": "https://res.klook.com/image/upload/326x460_occmas.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/247010-haikyu-anime-10th-anniversary-memorial-exhibition-immersive-exhibition/",
+      "tags": null,
+      "UUID": "8814640435b6505d89ceb86ebc962058"
+    },
+    {
+      "title": "忠泰美術館當期展覽《藤本壯介建築展：原初．未來．森》",
+      "date": "2027-01-02 ~ 2027-01-03",
+      "date_info": {
+        "start": "2027-01-02",
+        "end": "2027-01-03",
+        "type": 0
+      },
+      "address": "台北",
+      "figure": "https://res.klook.com/image/upload/藤本展Klook_BN_0801_活動首圖_直式_展期款_exqqmd.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/223624-jut-art-museum-current-exhibition-the-architecture-of-sou-fujimoto-primordial-future-forest/",
+      "tags": null,
+      "UUID": "faa4a6221ecb5437b0e740ab4f9cc027"
+    },
+    {
+      "title": "《最強台灣媽——媽祖文化展》",
+      "date": "2027-01-02 ~ 2027-04-06",
+      "date_info": {
+        "start": "2027-01-02",
+        "end": "2027-04-06",
+        "type": 0
+      },
+      "address": "台北",
+      "figure": "https://res.klook.com/image/upload/klook_單人預售套票_展演頁面活動首圖_326x460_c3kwwe.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/244391-the-mightiest-taiwan-mother-mazu-culture-exhibition/",
+      "tags": null,
+      "UUID": "78cf560790ab556ab86ce61a0f3d54c6"
+    },
+    {
+      "title": "現代藝術百年：莫內到馬諦斯－托雷多美術館珍藏展 II",
+      "date": "2027-01-02 ~ 2027-04-13",
+      "date_info": {
+        "start": "2027-01-02",
+        "end": "2027-04-13",
+        "type": 0
+      },
+      "address": "台北",
+      "figure": "https://res.klook.com/image/upload/Klook_展演頁面活動首圖_326x460_2_rypntc.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/242781-monet/",
+      "tags": null,
+      "UUID": "bfdcf8a97a575fb18637d3f1876774d5"
+    },
+    {
+      "title": "Beneath the Human",
+      "date": "2026-12-05 ~ 2027-01-30",
+      "date_info": {
+        "start": "2026-12-05",
+        "end": "2027-01-30",
+        "type": 0
+      },
+      "address": "也趣藝廊",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB01z3VK3kbtHdIeaVuhTVOO2OtICgymTWUHAfBKlpQTTyaJ4kt%2FN%2FMt38eZ8Kz7tXqKyKZ2ZACKtCK7zlJ46I%2FlNc%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=e53d7aad-e2b4-4c69-9d2f-e1f05abbee48&PageIndex=3&PageType=1",
+      "tags": null,
+      "UUID": "b5d857b966ae57a28c23f4a5585cbf50"
+    },
+    {
+      "title": "時空交響 Temporal Symphony",
+      "date": "2027-03-12 ~ 2027-02-12",
+      "date_info": {
+        "start": "2027-03-12",
+        "end": "2027-02-12",
+        "type": 0
+      },
+      "address": null,
+      "figure": "https://files.huashan1914.com/thumbnails/時空交響_Banner_1600x700_高清 (1).jpg",
+      "source_url": "https://www.huashan1914.com/exhibition/時空交響 Temporal Symphony",
+      "tags": [],
+      "UUID": "aa22e629f83159deb9502b8a76300ad2"
+    },
+    {
+      "title": "唱 我們的歌 流行音樂故事展｜門票｜臺北流行音樂中心",
+      "date": "2027-01-02 ~ 2027-06-30",
+      "date_info": {
+        "start": "2027-01-02",
+        "end": "2027-06-30",
+        "type": 0
+      },
+      "address": "台北",
+      "figure": "https://res.klook.com/image/upload/424_x_592_px_wyc4ya.png",
+      "source_url": "https://www.klook.com/zh-TW/activity/70429-music-island-stories-pop-music-in-taiwan-taipei/",
+      "tags": null,
+      "UUID": "fee0520506055bceb9f084d90060b098"
+    },
+    {
+      "title": "《Mundo Pixar Experience》皮克斯世界巡迴展 台灣站",
+      "date": "2027-01-02 ~ 2027-04-18",
+      "date_info": {
+        "start": "2027-01-02",
+        "end": "2027-04-18",
+        "type": 0
+      },
+      "address": "高雄",
+      "figure": "https://res.klook.com/image/upload/Pre-sale_tickets_Recommendation_Homepage_Search_0716_fo3d15.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/228488-mundo-pixar-experience/",
+      "tags": null,
+      "UUID": "1e97b289fde554a7a4d3270dfd8e8c58"
+    },
+    {
+      "title": "《與幾米頭碰頭》全境式沉浸互動展",
+      "date": "2027-01-02 ~ 2027-02-14",
+      "date_info": {
+        "start": "2027-01-02",
+        "end": "2027-02-14",
+        "type": 0
+      },
+      "address": "台北",
+      "figure": "https://res.klook.com/image/upload/盛大展出-Klook_展演首頁_直式_-向左向右版_jpzicr.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/240703-jimmy-s-head-to-head-an-immersive-interactive-exhibition/",
+      "tags": null,
+      "UUID": "f3d18c228ca05113bcc6eaa1477f5d22"
+    },
+    {
+      "title": "TOMICA & PLARAIL 交通慶典",
+      "date": "2027-01-02 ~ 2027-03-01",
+      "date_info": {
+        "start": "2027-01-02",
+        "end": "2027-03-01",
+        "type": 0
+      },
+      "address": "台北",
+      "figure": "https://res.klook.com/image/upload/網路用__KLOOK活動首圖_326x460_ohlvsj.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/157475-tomica-taipei/",
+      "tags": null,
+      "UUID": "264a2e4314fd5057806738d8e3fe4a19"
+    },
+    {
+      "title": "台北國際自行車展覽會",
+      "date": "2027-03-24 ~ 2027-03-27",
+      "date_info": {
+        "start": "2027-03-24",
+        "end": "2027-03-27",
+        "type": 0
+      },
+      "address": "南港展覽館1館南港展覽館2館",
+      "figure": null,
+      "source_url": "http://www.taipeicycle.com.tw",
+      "tags": null,
+      "UUID": "8a37a0c65eba5401833f8d5c35fb9b32"
+    },
+    {
+      "title": "動物王國大探險展-比薩大學自然史博物館",
+      "date": "2027-01-02 ~ 2027-03-07",
+      "date_info": {
+        "start": "2027-01-02",
+        "end": "2027-03-07",
+        "type": 0
+      },
+      "address": "高雄",
+      "figure": "https://res.klook.com/image/upload/klook_單人預售套票-1_展演頁面活動首圖_326x460_frjonx.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/213304-animal-kingdom-adventure-exhibition-natural-history-museum-of-the-university-of-pisa/",
+      "tags": null,
+      "UUID": "2ceb6a6aae05525f93669d580a2284e6"
+    },
+    {
+      "title": "真鍋大度個展「關係時態」－ 超越模擬的生命形式",
+      "date": "2027-01-02 ~ 2027-01-03",
+      "date_info": {
+        "start": "2027-01-02",
+        "end": "2027-01-03",
+        "type": 0
+      },
+      "address": "台中",
+      "figure": "https://res.klook.com/image/upload/賣票通路m3_FT_外框_Klook-326-460_nifw5k.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/237862-daito-manabe-solo-exhibition-relational-time/",
+      "tags": null,
+      "UUID": "7f7189ff5bec5ac3aad7ba01eb91147a"
+    },
+    {
+      "title": "藥師少女的獨語《宮廷的試煉》沉浸體驗展",
+      "date": "2027-01-02 ~ 2027-04-06",
+      "date_info": {
+        "start": "2027-01-02",
+        "end": "2027-04-06",
+        "type": 0
+      },
+      "address": "台北",
+      "figure": "https://res.klook.com/image/upload/banner_424x592_A_雙人_rxtfv6.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/249739-the-apothecary-diaries/",
+      "tags": null,
+      "UUID": "6c80819858db5109b3207dd61c8606ae"
+    },
+    {
+      "title": "膽大黨 Animation Works展",
+      "date": "2027-01-02 ~ 2027-04-06",
+      "date_info": {
+        "start": "2027-01-02",
+        "end": "2027-04-06",
+        "type": 0
+      },
+      "address": "台北",
+      "figure": "https://res.klook.com/image/upload/Klook_326x460_1_igg0lt.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/245342-dan-da-dan-animation-works/",
+      "tags": null,
+      "UUID": "20fb275078b75c8884b9115fe1b61bd8"
+    },
+    {
+      "title": "七龍珠 英雄崛起 – 屏東",
+      "date": "2027-01-02 ~ 2027-04-11",
+      "date_info": {
+        "start": "2027-01-02",
+        "end": "2027-04-11",
+        "type": 0
+      },
+      "address": "屏東",
+      "figure": "https://res.klook.com/image/upload/2026_七龍珠_屏東_主視覺_網路banner_Klook_活動首圖_直式__424w_x_592h_ugq6ry.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/247083-dragon-ball-rise-of-heroes-pingtung/",
+      "tags": null,
+      "UUID": "9559e94b7005555cbd58f69c2a3effe3"
+    },
+    {
+      "title": "恐龍大復活關渡探險樂園 關渡碼頭貨櫃市集",
+      "date": "2027-01-02 ~ 2027-02-21",
+      "date_info": {
+        "start": "2027-01-02",
+        "end": "2027-02-21",
+        "type": 0
+      },
+      "address": "台北",
+      "figure": "https://res.klook.com/image/upload/截圖_2026-01-24_12.44.45_mauddh.png",
+      "source_url": "https://www.klook.com/zh-TW/activity/188369-dinosaur-resurrection-guandu-adventure-park/",
+      "tags": null,
+      "UUID": "7ec027448b9c5bc8be5440d481897cbd"
+    },
+    {
+      "title": "momomini 影視奇幻島：瑞丁島說故事｜科學教育館",
+      "date": "2027-01-23 ~ 2027-01-24",
+      "date_info": {
+        "start": "2027-01-23",
+        "end": "2027-01-24",
+        "type": 0
+      },
+      "address": "台北",
+      "figure": "https://res.klook.com/image/upload/瑞丁島說故事主視覺BN_424x592_fa5n3d.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/259614-momomini/",
+      "tags": null,
+      "UUID": "b69820d2e42c52418822a53a8276bcce"
+    },
+    {
+      "title": "臺中市立美術館 蠍子與青蛙：國巨基金會典藏展",
+      "date": "2027-01-02 ~ 2027-04-04",
+      "date_info": {
+        "start": "2027-01-02",
+        "end": "2027-04-04",
+        "type": 0
+      },
+      "address": "台中",
+      "figure": "https://res.klook.com/image/upload/line_oa_chat_261016_135508_vt5nz3.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/241499-taichung-museum-of-fine-arts-scorpion-and-frog-yageo-foundation-collection-exhibition/",
+      "tags": null,
+      "UUID": "14ffa723b5495e198d3769701b03d0d4"
+    },
+    {
+      "title": "【《土生萬物》陶・纖維創作展 】A Touch of Earth: Ceramic & Fiber Arts Exhibition",
+      "date": "2027-01-09 ~ 2027-01-16",
+      "date_info": {
+        "start": "2027-01-09",
+        "end": "2027-01-16",
+        "type": 0
+      },
+      "address": "臻品藝術中心",
+      "figure": "https://d2onjhd726mt7c.cloudfront.net/images/datas/000/130/543/l7cymej3zhhjrcq2l3abdpz61cgrume5_800x420^.jpg",
+      "source_url": "https://artemperor.tw/tidbits/20819",
+      "tags": null,
+      "UUID": "965c839209ee5d90a2474e7056bed1ab"
+    },
+    {
+      "title": "San-X 90週年紀念展 in 台灣｜高雄場",
+      "date": "2027-01-02 ~ 2027-02-21",
+      "date_info": {
+        "start": "2027-01-02",
+        "end": "2027-02-21",
+        "type": 0
+      },
+      "address": "高雄",
+      "figure": "https://res.klook.com/image/upload/sanX-KLOOK_Klook_展演首頁-326-460_直式_2_m1wqp2.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/214807-san-x-90th-anniversary-exhibition-in-taiwan/",
+      "tags": null,
+      "UUID": "5cc3cb8cb3615fc89fbb0d6d0e7a4151"
+    },
+    {
+      "title": "Shozo SHIMAMOTO Selection",
+      "date": "2026-11-21 ~",
+      "date_info": {
+        "start": "2026-11-21",
+        "end": null,
+        "type": 3
+      },
+      "address": "台北空間",
+      "figure": "https://www.whitestone-gallery.com/cdn/shop/articles/20261121_tw_Shozo-Shimamoto_header_sp_300x300.jpg?v=1795765288",
+      "source_url": "https://www.whitestone-gallery.com/zh-hant/blogs/gallery-exhibitions/tw-shozo-shimamoto-selection-122026",
+      "tags": null,
+      "UUID": "64ae094d60d65bb1bfbc1738a550a455"
+    },
+    {
+      "title": "「借景」林煒翔",
+      "date": "2027-01-16 ~ 2027-02-27",
+      "date_info": {
+        "start": "2027-01-16",
+        "end": "2027-02-27",
+        "type": 0
+      },
+      "address": "安卓藝術",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB01%2BzHyS2eUAGWuxEXMs7ZNFs8OCtV6oh9LuTLj%2BQtgYKc3CbzEhxXSoJ%2FjYnueb9I0Q0K%2B%2FghK9PpkvfsNcLfGHs%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=3b4bdbca-9e5d-4aec-b3dd-b6a465935903&PageIndex=2&PageType=1",
+      "tags": null,
+      "UUID": "f6d03e15559059e08af1f6f60080191c"
+    },
+    {
+      "title": "離我最近的世界：鮑蓓個展",
+      "date": "2026-11-21 ~ 2027-01-02",
+      "date_info": {
+        "start": "2026-11-21",
+        "end": "2027-01-02",
+        "type": 0
+      },
+      "address": "台北空間",
+      "figure": "https://www.whitestone-gallery.com/cdn/shop/articles/20261121_tw_Bao-Pei_oe_header_sp_300x300.jpg?v=1796286485",
+      "source_url": "https://www.whitestone-gallery.com/zh-hant/blogs/gallery-exhibitions/tw-bao-pei-112026",
+      "tags": null,
+      "UUID": "2c2d85176b055fbaa0fed258d5922163"
+    },
+    {
+      "title": "台北XR沉浸玩家｜《生命的紀元》、《1874那一夜：印象派在巴黎》、《消失的法老》｜松山文創園區",
+      "date": "2027-01-02 ~ 2027-06-30",
+      "date_info": {
+        "start": "2027-01-02",
+        "end": "2027-06-30",
+        "type": 0
+      },
+      "address": "台北",
+      "figure": "https://res.klook.com/image/upload/KLOOK-三合一_展演頁面活動首圖_326x460_3_vgorcy.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/205368-immersive-journey-in-ancient-egypt/",
+      "tags": null,
+      "UUID": "f597f7b9dbb357cf83d5d36e4d533b50"
+    },
+    {
+      "title": "高雄駁二｜還是先躺一下再說？Lay Down【門票】",
+      "date": "2027-01-02 ~ 2027-06-13",
+      "date_info": {
+        "start": "2027-01-02",
+        "end": "2027-06-13",
+        "type": 0
+      },
+      "address": "高雄",
+      "figure": "https://res.klook.com/image/upload/klook_展演頁面活動首圖_1_vnhny0.jpg",
+      "source_url": "https://www.klook.com/zh-TW/activity/217835-kaohsiung-pier-2-lay-down-ticket/",
+      "tags": null,
+      "UUID": "831c22b6df4f5627826c70cb346e9dbc"
+    },
+    {
+      "title": "【童里展覽】大伐木 — Adoor Yeh : 阿多漫畫原稿展",
+      "date": "2026-12-05 ~ 2027-01-10",
+      "date_info": {
+        "start": "2026-12-05",
+        "end": "2027-01-10",
+        "type": 0
+      },
+      "address": "童里書店",
+      "figure": "https://cultureexpress.taipei/UploadPlugin?file=%2Fw6lriPeTD4Ry1335WB018dzT8cy%2BLQd8xisJD2z65vZTmuO1jV6WnavOvS1S%2FeaxUYMWdNVQobyyA%2F36dWZ6gW8cc4RavWzcfA5Z8ilv7g%3D",
+      "source_url": "https://cultureexpress.taipei/Event/C000003?ID=483ad5c5-306b-470b-8eda-0dbd343b828a&PageIndex=4&PageType=1",
+      "tags": null,
+      "UUID": "6af3baa3b48553bebc6ea139be9cec79"
     }
   ]
 }
